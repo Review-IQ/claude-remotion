@@ -23,11 +23,11 @@ export const Caption: React.FC<CaptionProps> = ({ words, className }) => {
 	const currentTime = frame / fps;
 
 	return (
-		<div className="absolute bottom-8 left-0 right-0 flex justify-center px-8 z-50">
+		<div className="absolute bottom-16 left-0 right-0 flex justify-center px-10 z-50">
 			<div
-				className={`px-8 py-5 rounded-xl max-w-5xl bg-black/85 ${className ?? ""}`}
+				className={`px-5 py-2.5 rounded-xl max-w-3xl bg-black/60 ${className ?? ""}`}
 			>
-				<p className="text-5xl font-semibold leading-tight text-center tracking-wide">
+				<p className="text-3xl font-semibold leading-snug text-center tracking-wide">
 					{words.map((word, index) => {
 						const isActive = currentTime >= word.start && currentTime < word.end;
 						return (

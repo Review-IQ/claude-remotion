@@ -1,0 +1,109 @@
+{
+  "scenes": [
+    {
+      "id": "intro",
+      "role": "intro",
+      "narration": "Meet Reppaxio Marketing — all your social media, run by AI.",
+      "heading": "Repaxio Marketing",
+      "subheading": "All your social, run by AI.",
+      "layout": "center",
+      "visual": {
+        "kind": "video",
+        "source": "ai",
+        "prompt": "a happy local cafe owner smiling while holding a tablet at a bright modern counter, warm violet evening light, content and ideas flowing around them, cinematic, inviting, no text, no signage, no readable text"
+      },
+      "captionFixups": [
+        { "match": ["Reppaxio"], "replace": "Repaxio" }
+      ]
+    },
+    {
+      "id": "problem",
+      "role": "problem",
+      "narration": "Posting everywhere, every day, is a full-time job.",
+      "heading": "Too many platforms, too little time",
+      "layout": "lower-third",
+      "visual": {
+        "kind": "video",
+        "source": "ai",
+        "prompt": "an overwhelmed small-business owner late at night surrounded by several glowing phone screens on a counter, moody low violet light, slightly stressed mood, cinematic, no text, no signage, no readable text"
+      }
+    },
+    {
+      "id": "composer",
+      "role": "feature",
+      "narration": "Just describe your post — AI writes it for every platform.",
+      "heading": "Describe it. AI writes it.",
+      "subheading": "A caption tuned to every platform.",
+      "layout": "left",
+      "visual": {
+        "kind": "video",
+        "source": "ai",
+        "prompt": "close-up of a hand calmly typing a short note on a tablet in a bright modern workspace, soft glowing content cards blooming outward from the screen, warm violet accents, shallow focus, cinematic, no text, no signage, no readable text"
+      }
+    },
+    {
+      "id": "formats",
+      "role": "feature",
+      "narration": "Posts, Reels and Stories for Facebook, Instagram, TikTok and Google.",
+      "heading": "Every format, every platform",
+      "subheading": "Feed · Reels · Stories.",
+      "layout": "left",
+      "visual": {
+        "kind": "video",
+        "source": "ai",
+        "prompt": "dynamic abstract motion of vertical video frames and photo cards flying outward toward glowing rounded app icons, energetic premium social media feeling, violet and indigo tones, cinematic, no text, no logos, no readable text"
+      }
+    },
+    {
+      "id": "calendar",
+      "role": "feature",
+      "narration": "Plan it on one calendar — AI posts at the best time.",
+      "heading": "One calendar, perfect timing",
+      "subheading": "AI best-time scheduling.",
+      "layout": "left",
+      "visual": {
+        "kind": "video",
+        "source": "ai",
+        "prompt": "hands arranging glowing post tiles across a clean monthly grid on a tablet on a desk, soft violet light, organized calm productive mood, shallow depth of field, cinematic, no text, no readable text"
+      }
+    },
+    {
+      "id": "inbox",
+      "role": "feature",
+      "narration": "Every comment and mention in one inbox, with AI-drafted replies.",
+      "heading": "One inbox. AI replies.",
+      "subheading": "Comments & mentions, handled.",
+      "layout": "left",
+      "visual": {
+        "kind": "video",
+        "source": "ai",
+        "prompt": "abstract stream of soft rounded chat and comment bubbles flowing smoothly into one tidy glowing panel, a single bright reply bubble appearing, calm violet tones, premium and reassuring, cinematic, no text, no readable text"
+      }
+    },
+    {
+      "id": "analytics",
+      "role": "social-proof",
+      "narration": "See what's working — engagement and reach across every channel.",
+      "heading": "Know what works",
+      "layout": "lower-third",
+      "visual": {
+        "kind": "video",
+        "source": "ai",
+        "prompt": "abstract glowing analytics with gently rising engagement curves and floating like and share icons, violet bokeh, premium data-driven feeling, cinematic, no text, no numbers, no readable text"
+      }
+    },
+    {
+      "id": "cta",
+      "role": "cta",
+      "narration": "Become a founding partner and get 20% off for life at Reppaxio dot com.",
+      "heading": "Become a founding partner",
+      "subheading": "20% off for life · join the waitlist · repaxio.com",
+      "layout": "center",
+      "visual": { "kind": "slide" },
+      "showLogo": true,
+      "captionFixups": [
+        { "match": ["Reppaxio", "dot", "com"], "replace": "Repaxio.com" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "scenes": [
+    {
+      "id": "trap",
+      "role": "problem",
+      "narration": "One owner paid eighteen hundred dollars just to leave her review tool.",
+      "heading": "The contract trap",
+      "layout": "lower-third",
+      "visual": {
+        "kind": "video",
+        "source": "ai",
+        "prompt": "a frustrated auto detailing shop owner standing in their garage staring at a paper bill on a clipboard, warm amber late-afternoon light, subtle stress, cinematic, shallow depth of field, no text, no signage, no readable text"
+      },
+      "overlay": {
+        "kind": "cards",
+        "cards": [
+          { "badge": "Verified review", "title": "\"$1,800 just to release my number.\"", "subtitle": "— a Podium customer, Capterra" }
+        ]
+      }
+    },
+    {
+      "id": "samejobs",
+      "role": "feature",
+      "narration": "Reppaxio does the same jobs — reviews, texting, replies.",
+      "heading": "Everything Podium does",
+      "subheading": "Reviews · Texting · AI replies",
+      "layout": "left",
+      "visual": {
+        "kind": "video",
+        "source": "ai",
+        "prompt": "close-up of a calm shop owner's hands using a phone at a tidy service counter, soft amber light, gentle glowing cards blooming outward from the screen, premium, cinematic, shallow focus, no text, no signage, no readable text"
+      },
+      "overlay": {
+        "kind": "chips",
+        "chips": ["Review requests", "Two-way texting", "AI replies", "Review-to-social"]
+      },
+      "captionFixups": [ { "match": ["Reppaxio"], "replace": "Repaxio" } ]
+    },
+    {
+      "id": "price",
+      "role": "feature",
+      "narration": "Seventy-nine a month — not a four-hundred-dollar base.",
+      "heading": "$79/mo, not $399 to start",
+      "layout": "left",
+      "visual": {
+        "kind": "video",
+        "source": "ai",
+        "prompt": "a relieved local business owner smiling slightly while looking at a tablet in a bright modern auto shop, warm golden light, a feeling of savings and relief, cinematic, shallow depth of field, no text, no numbers, no readable text"
+      },
+      "overlay": {
+        "kind": "kpis",
+        "items": [
+          { "value": "$79", "label": "Repaxio /mo" },
+          { "value": "$169", "label": "3 locations" }
+        ]
+      }
+    },
+    {
+      "id": "freedom",
+      "role": "feature",
+      "narration": "Month to month. Keep your number. Texting included.",
+      "heading": "None of the lock-in",
+      "layout": "left",
+      "visual": {
+        "kind": "video",
+        "source": "ai",
+        "prompt": "a confident auto shop owner locking up their shop at dusk, free and in control, warm amber tones, open and calm mood, cinematic, shallow depth of field, no text, no signage, no readable text"
+      },
+      "overlay": {
+        "kind": "chips",
+        "chips": ["Month-to-month", "Keep your number", "Texting included"]
+      }
+    },
+    {
+      "id": "cta",
+      "role": "cta",
+      "narration": "See the difference at Reppaxio dot com.",
+      "heading": "Everything Podium does. None of the lock-in.",
+      "subheading": "From $79/mo · repaxio.com",
+      "layout": "center",
+      "visual": { "kind": "slide" },
+      "showLogo": true,
+      "captionFixups": [ { "match": ["Reppaxio", "dot", "com"], "replace": "Repaxio.com" } ]
+    }
+  ]
+}

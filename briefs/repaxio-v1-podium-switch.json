@@ -1,0 +1,23 @@
+{
+  "product": "Repaxio Reputation",
+  "name": "everything-podium-does",
+  "valueProp": "Everything Podium does — reviews, texting, replies — without the contract trap.",
+  "features": [
+    "Automatic review requests",
+    "Two-way texting included",
+    "AI-drafted review replies",
+    "Month-to-month — no lock-in"
+  ],
+  "audience": "auto repair & detailing owners and anyone burned by Podium or Birdeye",
+  "tone": "confident, direct, a little cheeky",
+  "cta": "See the difference at repaxio.com",
+  "website": "repaxio.com",
+  "themeId": "repaxio-reputation",
+  "preset": "Portrait-1080p",
+  "targetSeconds": 22,
+  "footageMode": "ai",
+  "videoProvider": "wan",
+  "voiceId": "21m00Tcm4TlvDq8ikWAM",
+  "brandAssets": { "logo": "images/repaxio-logo.svg", "logoSize": 200 },
+  "musicSrc": "audio/sample-music.mp3"
+}

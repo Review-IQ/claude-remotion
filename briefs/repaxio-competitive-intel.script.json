@@ -1,0 +1,141 @@
+{
+  "scenes": [
+    {
+      "id": "hook",
+      "role": "intro",
+      "narration": "Every morning, the line forms across the street. Not here.",
+      "layout": "fullbleed",
+      "visual": {
+        "kind": "video",
+        "source": "ai",
+        "prompt": "wide cinematic shot at dawn: a cafe owner, a woman in her forties wearing a dark green apron, standing at the window of her quiet empty cafe, gazing across the street at a busy rival coffee shop with a long line outside, warm low morning light through the glass, wistful longing mood, cinematic, professional, no text, no signage, no readable text"
+      }
+    },
+    {
+      "id": "mystery",
+      "role": "problem",
+      "narration": "Same prices. Same hours. So why are they winning?",
+      "heading": "Why them?",
+      "layout": "lower-third",
+      "visual": {
+        "kind": "video",
+        "source": "ai",
+        "prompt": "slow push-in close-up: a cafe owner, a woman in her forties wearing a dark green apron, leaning on her espresso counter deep in thought, quiet empty cafe behind her, moody warm low light, pensive searching expression, cinematic, professional, no text, no signage, no readable text"
+      }
+    },
+    {
+      "id": "discovery",
+      "role": "problem",
+      "narration": "The difference wasn't the coffee. It was their reviews.",
+      "heading": "It's the reviews",
+      "layout": "lower-third",
+      "visual": {
+        "kind": "video",
+        "source": "ai",
+        "prompt": "insert shot, shallow depth of field: a cafe owner, a woman in her forties wearing a dark green apron, holding a softly glowing smartphone at the counter, her face lit by the screen, dawning moment of realization, warm intimate light, cinematic, professional, no text, no signage, no readable text"
+      }
+    },
+    {
+      "id": "reveal",
+      "role": "product",
+      "narration": "Reppaxio shows you exactly where you stand in your market.",
+      "heading": "Competitive Intelligence",
+      "subheading": "Track, compare, and outperform your local competitors.",
+      "layout": "lower-third",
+      "visual": {
+        "kind": "image",
+        "src": "images/repaxio/competitors.jpg",
+        "objectFit": "contain"
+      },
+      "captionFixups": [{ "match": ["Reppaxio"], "replace": "Repaxio" }]
+    },
+    {
+      "id": "leaderboard",
+      "role": "feature",
+      "narration": "Track up to ten nearby competitors, ranked on one leaderboard.",
+      "heading": "Know the whole block",
+      "layout": "left",
+      "visual": {
+        "kind": "video",
+        "source": "ai",
+        "prompt": "slow lateral dolly along a charming neighborhood street of small storefronts in soft morning light, people walking past cafes and shops, gentle depth, cinematic, professional, no text, no signage, no readable text"
+      },
+      "overlay": {
+        "kind": "cards",
+        "title": "Competitive Leaderboard",
+        "cards": [
+          { "badge": "#1", "title": "Market Leader", "subtitle": "Score 86 · 4.4★ · 48,784 reviews" },
+          { "badge": "#5 YOU", "title": "Your Business", "subtitle": "Score 80 · 4.9★ · Best rating in market" }
+        ]
+      }
+    },
+    {
+      "id": "gaps",
+      "role": "feature",
+      "narration": "Gap analysis shows where you lead, and where you're losing.",
+      "heading": "Find the gap",
+      "layout": "left",
+      "visual": {
+        "kind": "video",
+        "source": "ai",
+        "prompt": "close-up of the hands of a woman in her forties wearing a dark green apron typing on a laptop at a wooden cafe table, focused determined mood, warm interior light, shallow focus, cinematic, professional, no text, no signage, no readable text"
+      },
+      "overlay": {
+        "kind": "chips",
+        "title": "Gap Analysis",
+        "chips": [
+          "Rating · Leading",
+          "Review volume · Critical",
+          "Review velocity · Critical",
+          "Response rate · Leading"
+        ]
+      }
+    },
+    {
+      "id": "themes",
+      "role": "feature",
+      "narration": "AI reads their reviews and hands you the gaps to close.",
+      "heading": "Their reviews, decoded",
+      "layout": "left",
+      "visual": {
+        "kind": "video",
+        "source": "ai",
+        "prompt": "a cafe owner, a woman in her forties wearing a dark green apron, writing notes on a small notepad beside her espresso machine, resolved confident mood, warm workshop light, cinematic, professional, no text, no signage, no readable text"
+      },
+      "overlay": {
+        "kind": "cards",
+        "title": "Theme Gap Analysis",
+        "cards": [
+          { "badge": "STRENGTH", "title": "Friendly staff, fast service", "subtitle": "Your reviews say it best" },
+          { "badge": "GAP TO CLOSE", "title": "Weekend hours", "subtitle": "Keeps coming up in their reviews" },
+          { "badge": "HIGH IMPACT", "title": "Extend Saturday hours", "subtitle": "Recommendation" }
+        ]
+      }
+    },
+    {
+      "id": "payoff",
+      "role": "social-proof",
+      "narration": "Three months later, the line moved to your side.",
+      "heading": "Your side of the street",
+      "layout": "lower-third",
+      "visual": {
+        "kind": "video",
+        "source": "ai",
+        "prompt": "wide cinematic shot at golden hour: a cafe owner, a woman in her forties wearing a dark green apron, standing proudly at the window of her cafe, a long happy line of customers now outside HER door, warm triumphant golden light, quiet satisfied smile, cinematic, professional, no text, no signage, no readable text"
+      }
+    },
+    {
+      "id": "cta",
+      "role": "cta",
+      "narration": "Join the waitlist and become a founding partner at Reppaxio dot com.",
+      "heading": "Become a founding partner",
+      "subheading": "Join the waitlist · repaxio.com",
+      "layout": "center",
+      "visual": { "kind": "slide" },
+      "showLogo": true,
+      "captionFixups": [
+        { "match": ["Reppaxio", "dot", "com"], "replace": "Repaxio.com" }
+      ]
+    }
+  ]
+}

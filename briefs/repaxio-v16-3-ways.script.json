@@ -1,0 +1,84 @@
+{
+  "scenes": [
+    {
+      "id": "intro",
+      "role": "intro",
+      "narration": "Want more Google reviews this month? Three easy ways.",
+      "heading": "3 ways to get more reviews",
+      "subheading": "This month — no awkward ask.",
+      "layout": "center",
+      "visual": {
+        "kind": "video",
+        "source": "ai",
+        "prompt": "a cheerful local business owner smiling behind the counter of a bright modern shop, warm amber daylight, welcoming and confident mood, cinematic, shallow depth of field, no text, no signage, no readable text"
+      }
+    },
+    {
+      "id": "tip1",
+      "role": "feature",
+      "narration": "One: ask at the counter with a simple QR code.",
+      "heading": "1. Ask at the counter",
+      "subheading": "A QR they scan in seconds.",
+      "layout": "left",
+      "visual": {
+        "kind": "video",
+        "source": "ai",
+        "prompt": "close-up of a customer holding a phone over a small QR stand on a shop counter, soft glowing card rising from the screen, warm amber tones, premium, cinematic, shallow focus, no text, no signage, no readable text"
+      },
+      "overlay": {
+        "kind": "chips",
+        "chips": ["Scan to review", "No awkward ask", "Every customer"]
+      }
+    },
+    {
+      "id": "tip2",
+      "role": "feature",
+      "narration": "Two: auto-text the review link right after they leave.",
+      "heading": "2. Auto-text after the visit",
+      "subheading": "The link, sent for you.",
+      "layout": "left",
+      "visual": {
+        "kind": "video",
+        "source": "ai",
+        "prompt": "close-up of a hand holding a phone showing a glowing message bubble, cozy shop blurred in the background, warm amber light, calm and effortless mood, cinematic, shallow depth of field, no text, no signage, no readable text"
+      },
+      "overlay": {
+        "kind": "chat",
+        "bubbles": [
+          { "from": "us", "text": "Thanks for coming in! Mind leaving a quick review? ⭐" },
+          { "from": "them", "text": "Just did — 5 stars!" }
+        ]
+      }
+    },
+    {
+      "id": "tip3",
+      "role": "feature",
+      "narration": "Three: reply to every review — AI drafts it for you.",
+      "heading": "3. Reply to every review",
+      "subheading": "AI drafts it; you tap send.",
+      "layout": "left",
+      "visual": {
+        "kind": "video",
+        "source": "ai",
+        "prompt": "a relaxed shop owner smiling at a phone while taking a short break in a warm modern shop, golden amber light, satisfied and in-control mood, cinematic, shallow depth of field, no text, no signage, no readable text"
+      },
+      "overlay": {
+        "kind": "cards",
+        "cards": [
+          { "badge": "Google", "title": "★★★★★ \"Loved it — so friendly!\"", "subtitle": "AI reply ready ✨" }
+        ]
+      }
+    },
+    {
+      "id": "cta",
+      "role": "cta",
+      "narration": "Visit Reppaxio dot com now for early-bird benefits.",
+      "heading": "Get more reviews this month",
+      "subheading": "Visit repaxio.com now · early-bird benefits",
+      "layout": "center",
+      "visual": { "kind": "slide" },
+      "showLogo": true,
+      "captionFixups": [ { "match": ["Reppaxio", "dot", "com"], "replace": "Repaxio.com" } ]
+    }
+  ]
+}

@@ -17,6 +17,9 @@ import {
 import { Example2Square } from "./compositions/example2/Composition";
 import { MyVideo } from "./compositions/my-video/Composition";
 import { ElectricCars } from "./compositions/electric-cars/Composition";
+import { AutoPromo, calculateAutoPromoMetadata } from "./auto/AutoPromo";
+import { manifestSchema } from "./auto/manifest";
+import { saasSampleManifest } from "./auto/samples/saas-sample";
 import { VIDEO_CONFIG, getDurationInFrames } from "./config";
 import {
   sampleTypeScript,
@@ -35,6 +38,19 @@ export const RemotionRoot: React.FC = () => {
 
         <Folder name="ElectricCars">
           <ElectricCars />
+        </Folder>
+
+        {/* Data-driven auto-generated promo. Edit the manifest in the props
+            panel (or render with --props=manifest.json) — duration and size
+            derive from the manifest via calculateMetadata. */}
+        <Folder name="AutoPromo">
+          <Composition
+            id="AutoPromoSample"
+            component={AutoPromo}
+            schema={manifestSchema}
+            defaultProps={saasSampleManifest}
+            calculateMetadata={calculateAutoPromoMetadata}
+          />
         </Folder>
 
         {/* Example compositions for reference */}

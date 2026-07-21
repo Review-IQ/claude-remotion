@@ -1,0 +1,81 @@
+{
+  "scenes": [
+    {
+      "id": "hook",
+      "role": "intro",
+      "narration": "A first visit is nice. Ten is a business.",
+      "heading": "Turn one visit into ten",
+      "subheading": "Loyalty that brings them back.",
+      "layout": "center",
+      "visual": {
+        "kind": "video",
+        "source": "ai",
+        "prompt": "a warm cozy cafe where a smiling barista hands a coffee to a happy regular customer at the counter, soft natural pink-warm morning light, inviting local-business atmosphere, cinematic, shallow depth of field, no text, no signage, no readable text"
+      }
+    },
+    {
+      "id": "enroll",
+      "role": "feature",
+      "narration": "They scan once at the counter — and they're in.",
+      "heading": "Scan to join",
+      "subheading": "No app to download.",
+      "layout": "left",
+      "visual": {
+        "kind": "video",
+        "source": "ai",
+        "prompt": "close-up of a customer's hand holding a phone over a small QR stand on a cafe counter, a soft glowing rewards card blooming from the screen, warm pink accents, premium, cinematic, shallow focus, no text, no signage, no readable text"
+      },
+      "overlay": {
+        "kind": "chips",
+        "chips": ["Scan to join", "Earn points", "No app needed"]
+      }
+    },
+    {
+      "id": "comeback",
+      "role": "feature",
+      "narration": "Points and tiers give them a reason to come back.",
+      "heading": "Points & tiers",
+      "subheading": "A reason to return.",
+      "layout": "left",
+      "visual": {
+        "kind": "video",
+        "source": "ai",
+        "prompt": "a happy returning customer being greeted warmly by name in a boutique salon, warm inviting pink-toned light, sense of belonging and repeat visits, cinematic, shallow depth of field, no text, no signage, no readable text"
+      },
+      "overlay": {
+        "kind": "cards",
+        "cards": [
+          { "badge": "Rewards", "title": "Earn points on every visit", "subtitle": "Silver → Gold → VIP" }
+        ]
+      }
+    },
+    {
+      "id": "refer",
+      "role": "feature",
+      "narration": "A branded rewards page — and referrals that bring friends.",
+      "heading": "Your branded rewards page",
+      "subheading": "Refer a friend, both win.",
+      "layout": "left",
+      "visual": {
+        "kind": "video",
+        "source": "ai",
+        "prompt": "two friends laughing together as they walk into a local retail shop, one showing the other their phone, warm pink-gold light, word-of-mouth and community feeling, cinematic, shallow depth of field, no text, no signage, no readable text"
+      },
+      "overlay": {
+        "kind": "chips",
+        "chips": ["Branded rewards page", "Referral codes", "Both get a perk"]
+      }
+    },
+    {
+      "id": "cta",
+      "role": "cta",
+      "narration": "Visit Reppaxio dot com now for early-bird benefits.",
+      "heading": "Turn one visit into ten",
+      "subheading": "Visit repaxio.com now · early-bird benefits",
+      "layout": "center",
+      "visual": { "kind": "slide" },
+      "showLogo": true,
+      "captionFixups": [ { "match": ["Reppaxio", "dot", "com"], "replace": "Repaxio.com" } ]
+    }
+  ]
+}

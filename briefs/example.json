@@ -1,0 +1,22 @@
+{
+  "product": "Nimbus",
+  "valueProp": "Analytics that runs itself.",
+  "features": [
+    "Auto-insights that explain what changed and why",
+    "Real-time alerts the moment a metric moves",
+    "One workspace that unifies every data source"
+  ],
+  "audience": "data-driven product teams",
+  "tone": "confident, modern, friendly",
+  "cta": "Start free today",
+  "website": "nimbus.app",
+  "themeId": "midnight",
+  "preset": "Landscape-1080p",
+  "targetSeconds": 30,
+  "footageMode": "ai",
+  "brandAssets": {
+    "logo": "images/logo.png",
+    "screenshots": ["images/sample-screenshot.png"]
+  },
+  "musicSrc": "audio/sample-music.mp3"
+}

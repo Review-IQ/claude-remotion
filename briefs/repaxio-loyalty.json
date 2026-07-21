@@ -1,0 +1,24 @@
+{
+  "product": "Repaxio",
+  "valueProp": "Turn first-time customers into loyal regulars.",
+  "features": [
+    "One QR code — no app to download",
+    "Points, tiers, and rewards that drive repeat visits",
+    "Built-in referrals so members bring friends"
+  ],
+  "audience": "multi-location restaurants, retail, and service businesses",
+  "tone": "warm, confident, modern",
+  "cta": "Start your loyalty program in 5 minutes",
+  "website": "repaxio.com",
+  "themeId": "repaxio",
+  "preset": "Landscape-1080p",
+  "targetSeconds": 32,
+  "footageMode": "ai",
+  "videoProvider": "wan",
+  "brandAssets": {
+    "logo": "images/repaxio-logo.svg",
+    "logoSize": 200,
+    "screenshots": ["images/repaxio/wallet.jpg", "images/repaxio/dashboard.jpg"]
+  },
+  "musicSrc": "audio/sample-music.mp3"
+}

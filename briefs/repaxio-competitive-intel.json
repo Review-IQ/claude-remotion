@@ -1,0 +1,27 @@
+{
+  "product": "Repaxio Competitive Intelligence",
+  "name": "competitive-intelligence",
+  "valueProp": "See exactly why competitors are winning — and take it back.",
+  "features": [
+    "Track up to 10 nearby competitors from Google",
+    "Competitive leaderboard with a 0-100 Repaxio Score",
+    "Gap analysis: where you lead, where you're losing",
+    "AI theme analysis of competitor reviews"
+  ],
+  "audience": "local business owners who watch competitors win and don't know why",
+  "tone": "cinematic, empathetic, quietly confident",
+  "cta": "Become a founding partner",
+  "website": "repaxio.com",
+  "themeId": "repaxio-reputation",
+  "preset": "Landscape-1080p",
+  "targetSeconds": 45,
+  "footageMode": "ai",
+  "videoProvider": "wan",
+  "voiceId": "21m00Tcm4TlvDq8ikWAM",
+  "brandAssets": {
+    "logo": "images/repaxio-logo.svg",
+    "logoSize": 200,
+    "screenshots": ["images/repaxio/competitors.jpg"]
+  },
+  "musicSrc": "audio/sample-music.mp3"
+}

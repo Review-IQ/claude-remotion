@@ -1,0 +1,23 @@
+{
+  "product": "Repaxio Loyalty",
+  "name": "turn-one-visit-into-ten",
+  "valueProp": "Turn a first visit into a lifetime of repeat visits.",
+  "features": [
+    "Scan-to-join rewards — no app to download",
+    "Points and tiers that give a reason to come back",
+    "A branded rewards page",
+    "Referrals that bring their friends"
+  ],
+  "audience": "cafes, salons, and retail with repeat customers",
+  "tone": "warm, upbeat, local",
+  "cta": "Build loyalty at repaxio.com",
+  "website": "repaxio.com",
+  "themeId": "repaxio",
+  "preset": "Portrait-1080p",
+  "targetSeconds": 20,
+  "footageMode": "ai",
+  "videoProvider": "wan",
+  "voiceId": "21m00Tcm4TlvDq8ikWAM",
+  "brandAssets": { "logo": "images/repaxio-logo.svg", "logoSize": 200 },
+  "musicSrc": "audio/sample-music.mp3"
+}

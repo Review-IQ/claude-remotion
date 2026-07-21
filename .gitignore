@@ -19,3 +19,8 @@ out
 .vs/
 
 build
+# Generation / probe logs
+*.log
+
+# Local per-developer Claude settings (may contain personal keys)
+.claude/settings.local.json

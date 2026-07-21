@@ -6,8 +6,11 @@
   "license": "MIT",
   "private": true,
   "dependencies": {
+    "@anthropic-ai/sdk": "^0.100.1",
+    "@remotion/bundler": "4.0.382",
     "@remotion/cli": "4.0.382",
     "@remotion/preload": "^4.0.382",
+    "@remotion/renderer": "4.0.382",
     "@remotion/studio": "4.0.382",
     "@remotion/tailwind-v4": "4.0.382",
     "@remotion/transitions": "^4.0.382",
@@ -36,7 +39,8 @@
     "dev": "remotion studio",
     "build": "remotion bundle",
     "upgrade": "remotion upgrade",
-    "lint": "eslint src && tsc"
+    "lint": "eslint src && tsc",
+    "generate": "tsx src/auto/pipeline/generate.ts"
   },
   "sideEffects": [
     "*.css"

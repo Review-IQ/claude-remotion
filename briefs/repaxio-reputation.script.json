@@ -1,0 +1,81 @@
+{
+  "scenes": [
+    {
+      "id": "intro",
+      "role": "intro",
+      "narration": "Managing your reviews shouldn't be a full-time job.",
+      "heading": "Repaxio Reputation",
+      "subheading": "Own your reputation.",
+      "layout": "center",
+      "visual": {
+        "kind": "video",
+        "source": "ai",
+        "prompt": "warm modern small-business storefront at golden hour, the owner standing confidently in the doorway, soft natural light, cinematic, professional, inviting, no text, no signage, no readable text"
+      }
+    },
+    {
+      "id": "problem",
+      "role": "problem",
+      "narration": "Reviews pile up across Google, Yelp and Facebook, and bad ones slip through.",
+      "heading": "Reviews everywhere",
+      "layout": "lower-third",
+      "visual": {
+        "kind": "video",
+        "source": "ai",
+        "prompt": "a tired cafe owner late at night holding a phone while looking at a laptop at the counter, moody warm low light, slightly overwhelmed mood, cinematic, no text, no signage, no readable text"
+      }
+    },
+    {
+      "id": "inbox",
+      "role": "feature",
+      "narration": "Every review, from every platform, answered in one inbox.",
+      "heading": "One unified inbox",
+      "subheading": "Google, Yelp, Facebook.",
+      "layout": "lower-third",
+      "visual": { "kind": "image", "src": "images/repaxio/reviews-inbox.jpg", "objectFit": "contain" }
+    },
+    {
+      "id": "ai-replies",
+      "role": "feature",
+      "narration": "Turn hours of replying into seconds with on-brand AI drafts.",
+      "heading": "Replies in seconds",
+      "subheading": "On-brand, every time.",
+      "layout": "left",
+      "visual": {
+        "kind": "video",
+        "source": "ai",
+        "prompt": "close-up of a hand calmly typing on a laptop in a bright modern workspace, warm shallow focus, reassuring trustworthy mood, cinematic, no text, no signage, no readable text"
+      }
+    },
+    {
+      "id": "feedback-qr",
+      "role": "feature",
+      "narration": "Invite every guest to share their experience with a branded QR code.",
+      "heading": "Branded feedback QR",
+      "subheading": "Make reviewing effortless.",
+      "layout": "lower-third",
+      "visual": { "kind": "image", "src": "images/repaxio/feedback-qr.jpg", "objectFit": "contain" }
+    },
+    {
+      "id": "analytics",
+      "role": "social-proof",
+      "narration": "Track your reputation score, sentiment, and competitors in one view.",
+      "heading": "Your reputation, at a glance",
+      "layout": "lower-third",
+      "visual": { "kind": "image", "src": "images/repaxio/reviews-analytics.jpg", "objectFit": "contain" }
+    },
+    {
+      "id": "cta",
+      "role": "cta",
+      "narration": "Join the waitlist and become a founding partner at Reppaxio dot com.",
+      "heading": "Become a founding partner",
+      "subheading": "Join the waitlist · repaxio.com",
+      "layout": "center",
+      "visual": { "kind": "slide" },
+      "showLogo": true,
+      "captionFixups": [
+        { "match": ["Reppaxio", "dot", "com"], "replace": "Repaxio.com" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "product": "Repaxio Engagement",
+  "valueProp": "Two-way customer conversations that replace your CRM.",
+  "features": [
+    "Reach customers on SMS and WhatsApp, where they actually reply",
+    "Real two-way conversations in one shared inbox — not just blasts",
+    "Automated follow-ups after every visit, written by AI",
+    "Target the right customers with smart segments and AI campaigns",
+    "Track delivery, opens and ROI in real time"
+  ],
+  "audience": "multi-location restaurants, retail, and service businesses",
+  "tone": "warm, confident, AI-native",
+  "cta": "Become a founding partner — 20% off for life",
+  "website": "repaxio.com",
+  "themeId": "repaxio-engagement",
+  "preset": "Landscape-1080p",
+  "targetSeconds": 34,
+  "footageMode": "ai",
+  "videoProvider": "wan",
+  "voiceId": "21m00Tcm4TlvDq8ikWAM",
+  "brandAssets": {
+    "logo": "images/repaxio-logo.svg",
+    "logoSize": 200
+  },
+  "musicSrc": "audio/sample-music.mp3"
+}

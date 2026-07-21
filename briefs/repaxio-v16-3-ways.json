@@ -1,0 +1,22 @@
+{
+  "product": "Repaxio Reputation",
+  "name": "3-ways-to-get-more-reviews",
+  "valueProp": "Get more Google reviews this month — without the awkward ask.",
+  "features": [
+    "Ask at the counter with a QR code",
+    "Auto-text the review link after every visit",
+    "Reply to every review so more roll in"
+  ],
+  "audience": "local business owners — salons, cafes, auto, clinics",
+  "tone": "helpful, upbeat, practical",
+  "cta": "Start your trial at repaxio.com",
+  "website": "repaxio.com",
+  "themeId": "repaxio-reputation",
+  "preset": "Portrait-1080p",
+  "targetSeconds": 26,
+  "footageMode": "ai",
+  "videoProvider": "wan",
+  "voiceId": "21m00Tcm4TlvDq8ikWAM",
+  "brandAssets": { "logo": "images/repaxio-logo.svg", "logoSize": 200 },
+  "musicSrc": "audio/sample-music.mp3"
+}

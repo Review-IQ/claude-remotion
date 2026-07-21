@@ -1,0 +1,76 @@
+{
+  "scenes": [
+    {
+      "id": "hook",
+      "role": "intro",
+      "narration": "Every review, visit, and message — in one customer record.",
+      "heading": "One customer record",
+      "subheading": "Every interaction, together.",
+      "layout": "center",
+      "visual": {
+        "kind": "video",
+        "source": "ai",
+        "prompt": "a friendly local business owner smiling while looking at a tablet at a tidy counter, calm organized mood, soft natural light, cinematic, shallow depth of field, no text, no signage, no readable text"
+      }
+    },
+    {
+      "id": "channels",
+      "role": "feature",
+      "narration": "Reviews, texts, WhatsApp and visits — all in one profile.",
+      "heading": "Every channel, one profile",
+      "subheading": "Nothing lives in a silo.",
+      "layout": "left",
+      "visual": {
+        "kind": "video",
+        "source": "ai",
+        "prompt": "abstract soft streams of glowing chat bubbles, star icons and calendar dots flowing smoothly together into one single glowing rounded panel, premium unified feeling, cinematic, no text, no readable text"
+      },
+      "overlay": {
+        "kind": "chips",
+        "chips": ["Reviews", "SMS & WhatsApp", "Visits", "Loyalty"]
+      }
+    },
+    {
+      "id": "profile",
+      "role": "product",
+      "narration": "Open any customer and see their whole history.",
+      "heading": "Customer 360",
+      "subheading": "Reviews · Texts · Visits · Loyalty — one record.",
+      "layout": "left",
+      "visual": {
+        "kind": "video",
+        "source": "upload",
+        "src": "videos/customer360.mp4",
+        "objectFit": "contain"
+      }
+    },
+    {
+      "id": "control",
+      "role": "feature",
+      "narration": "Nothing scattered across five tools. Nothing slips.",
+      "heading": "No more scattered tools",
+      "subheading": "One login. One customer view.",
+      "layout": "left",
+      "visual": {
+        "kind": "video",
+        "source": "ai",
+        "prompt": "a relaxed owner calmly working at a single laptop in a bright modern shop, everything organized and in control, soft light, cinematic, shallow depth of field, no text, no signage, no readable text"
+      },
+      "overlay": {
+        "kind": "chips",
+        "chips": ["One login", "One customer view", "Nothing slips"]
+      }
+    },
+    {
+      "id": "cta",
+      "role": "cta",
+      "narration": "Visit Reppaxio dot com now for early-bird benefits.",
+      "heading": "Every customer, one record",
+      "subheading": "Visit repaxio.com now · early-bird benefits",
+      "layout": "center",
+      "visual": { "kind": "slide" },
+      "showLogo": true,
+      "captionFixups": [ { "match": ["Reppaxio", "dot", "com"], "replace": "Repaxio.com" } ]
+    }
+  ]
+}

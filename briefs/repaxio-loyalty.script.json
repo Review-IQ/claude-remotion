@@ -1,0 +1,97 @@
+{
+  "scenes": [
+    {
+      "id": "intro",
+      "role": "intro",
+      "narration": "Your best customers rarely come back on their own.",
+      "heading": "Repaxio Loyalty",
+      "subheading": "Turn first visits into regulars.",
+      "layout": "center",
+      "visual": {
+        "kind": "video",
+        "source": "ai",
+        "prompt": "warm cozy cafe interior, a happy customer smiling at the counter, soft natural window light, cinematic, inviting, no signage, no readable text"
+      }
+    },
+    {
+      "id": "problem",
+      "role": "problem",
+      "narration": "Paper punch cards get lost. Apps never get downloaded.",
+      "heading": "Loyalty without the friction",
+      "layout": "lower-third",
+      "visual": {
+        "kind": "video",
+        "source": "ai",
+        "prompt": "a quiet empty cafe counter at the end of the day, a single blank card lying on the wood, moody low light, no signage, no readable text"
+      }
+    },
+    {
+      "id": "enroll",
+      "role": "feature",
+      "narration": "One QR code turns any customer into a member in seconds.",
+      "heading": "Scan to join",
+      "subheading": "No app required.",
+      "layout": "left",
+      "visual": {
+        "kind": "video",
+        "source": "ai",
+        "prompt": "close-up of a hand tapping a smartphone near a sleek contactless reader at a bright cafe counter, warm shallow focus, no screens with text, no signage"
+      }
+    },
+    {
+      "id": "points",
+      "role": "feature",
+      "narration": "Every visit earns points and climbs them toward bigger rewards.",
+      "heading": "Points & tiers",
+      "subheading": "Bronze, Silver, Gold.",
+      "layout": "left",
+      "visual": {
+        "kind": "video",
+        "source": "ai",
+        "prompt": "celebratory golden confetti and warm bokeh lights, premium reward feeling, abstract, cinematic"
+      }
+    },
+    {
+      "id": "referrals",
+      "role": "feature",
+      "narration": "Members invite friends, and everyone earns.",
+      "heading": "Built-in referrals",
+      "layout": "left",
+      "visual": {
+        "kind": "video",
+        "source": "ai",
+        "prompt": "two friends laughing together over coffee at a restaurant table, warm natural light, candid"
+      }
+    },
+    {
+      "id": "wallet",
+      "role": "product",
+      "narration": "Their rewards live in a branded wallet — no app to install.",
+      "heading": "Their wallet, your brand",
+      "layout": "lower-third",
+      "visual": { "kind": "image", "src": "images/repaxio/wallet.jpg", "objectFit": "contain" }
+    },
+    {
+      "id": "setup",
+      "role": "product",
+      "narration": "Set it up in one dashboard, then print a QR poster to start.",
+      "heading": "Live in minutes",
+      "subheading": "Points, tiers, and rewards — your way.",
+      "layout": "lower-third",
+      "visual": { "kind": "image", "src": "images/repaxio/dashboard.jpg", "objectFit": "contain" }
+    },
+    {
+      "id": "cta",
+      "role": "cta",
+      "narration": "Join the waitlist and become a founding partner at Reppaxio dot com.",
+      "heading": "Become a founding partner",
+      "subheading": "Join the waitlist · repaxio.com",
+      "layout": "center",
+      "visual": { "kind": "slide" },
+      "showLogo": true,
+      "captionFixups": [
+        { "match": ["Reppaxio", "dot", "com"], "replace": "Repaxio.com" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "product": "Repaxio Marketing",
+  "valueProp": "Run all your social media with AI — in one place.",
+  "features": [
+    "Describe your post in plain English and AI writes it for every platform",
+    "Create posts, Reels and Stories for Facebook, Instagram, TikTok and Google",
+    "Plan everything on one calendar and let AI post at the best time",
+    "Reply to every comment and mention from one AI-assisted inbox",
+    "Track engagement and reach across all your platforms"
+  ],
+  "audience": "multi-location restaurants, retail, and service businesses",
+  "tone": "confident, modern, AI-native",
+  "cta": "Become a founding partner — 20% off for life",
+  "website": "repaxio.com",
+  "themeId": "repaxio-marketing",
+  "preset": "Landscape-1080p",
+  "targetSeconds": 34,
+  "footageMode": "ai",
+  "videoProvider": "wan",
+  "voiceId": "21m00Tcm4TlvDq8ikWAM",
+  "brandAssets": {
+    "logo": "images/repaxio-logo.svg",
+    "logoSize": 200
+  },
+  "musicSrc": "audio/sample-music.mp3"
+}

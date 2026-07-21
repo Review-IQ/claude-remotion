@@ -1,0 +1,149 @@
+{
+  "scenes": [
+    {
+      "id": "intro",
+      "role": "intro",
+      "narration": "Meet Reppaxio Engagement — conversations that replace your CRM.",
+      "heading": "Repaxio Engagement",
+      "subheading": "Conversations that replace your CRM.",
+      "layout": "center",
+      "visual": {
+        "kind": "video",
+        "source": "ai",
+        "prompt": "a happy local cafe owner smiling while texting a customer on a phone at a bright modern counter, warm emerald-green light, soft glowing chat bubbles floating nearby, cinematic, inviting, no text, no signage, no readable text"
+      },
+      "captionFixups": [
+        { "match": ["Reppaxio"], "replace": "Repaxio" }
+      ]
+    },
+    {
+      "id": "problem",
+      "role": "problem",
+      "narration": "Emails get ignored, and a full CRM is overkill.",
+      "heading": "Email alone isn't enough",
+      "layout": "lower-third",
+      "visual": {
+        "kind": "video",
+        "source": "ai",
+        "prompt": "an overwhelmed small-business owner staring at a laptop full of unread email at a dim counter late at night, moody low green light, slightly frustrated mood, cinematic, no text, no signage, no readable text"
+      }
+    },
+    {
+      "id": "channels",
+      "role": "feature",
+      "narration": "Reach customers on SMS and WhatsApp, where they actually reply.",
+      "heading": "Meet them where they are",
+      "subheading": "SMS & WhatsApp.",
+      "layout": "left",
+      "visual": {
+        "kind": "video",
+        "source": "ai",
+        "prompt": "close-up of a hand holding a phone as cheerful chat bubbles light up one after another, bright modern setting, warm emerald accents, shallow focus, energetic and friendly, cinematic, no text, no readable text"
+      },
+      "overlay": {
+        "kind": "chat",
+        "title": "SMS · Twilio",
+        "bubbles": [
+          { "from": "us", "text": "Hi Sarah! How was your visit today?" },
+          { "from": "them", "text": "Loved it — the new menu's great!" },
+          { "from": "us", "text": "Awesome 🙌 Mind leaving a quick review?" }
+        ]
+      }
+    },
+    {
+      "id": "conversations",
+      "role": "feature",
+      "narration": "Not blasts — real conversations, all in one shared inbox.",
+      "heading": "Real two-way conversations",
+      "subheading": "All in one inbox.",
+      "layout": "left",
+      "visual": {
+        "kind": "video",
+        "source": "ai",
+        "prompt": "abstract soft rounded chat bubbles flowing back and forth and gathering into one tidy glowing inbox panel, calm emerald-green tones, premium and reassuring, cinematic, no text, no readable text"
+      },
+      "overlay": {
+        "kind": "cards",
+        "title": "Inbox",
+        "cards": [
+          { "title": "Sarah M.", "subtitle": "Loved the new menu!" },
+          { "title": "Priya R.", "subtitle": "See you next week 👋" },
+          { "title": "James T.", "subtitle": "Thanks for the fast reply!" }
+        ]
+      }
+    },
+    {
+      "id": "followups",
+      "role": "feature",
+      "narration": "Automated follow-ups after every visit — AI writes, you approve.",
+      "heading": "Follow-ups on autopilot",
+      "subheading": "AI writes, you approve.",
+      "layout": "left",
+      "visual": {
+        "kind": "video",
+        "source": "ai",
+        "prompt": "a smooth glowing timeline of message cards gently sending themselves in sequence above a phone on a desk, calm productive mood, soft emerald light, shallow depth of field, cinematic, no text, no readable text"
+      },
+      "overlay": {
+        "kind": "cards",
+        "title": "Automated follow-ups",
+        "cards": [
+          { "badge": "Day 0", "title": "Thanks for visiting!", "subtitle": "Sent automatically" },
+          { "badge": "Day 3", "title": "We'd love your feedback", "subtitle": "AI-drafted" },
+          { "badge": "Day 14", "title": "Come back for 10% off", "subtitle": "Scheduled" }
+        ]
+      }
+    },
+    {
+      "id": "segments",
+      "role": "feature",
+      "narration": "Target the right customers with smart segments and AI campaigns.",
+      "heading": "The right message, the right people",
+      "subheading": "Smart segments · AI campaigns.",
+      "layout": "left",
+      "visual": {
+        "kind": "video",
+        "source": "ai",
+        "prompt": "abstract groups of softly glowing customer avatar circles sorting smoothly into neat clusters, premium data-driven feeling, emerald and teal tones, cinematic, no text, no readable text"
+      },
+      "overlay": {
+        "kind": "chips",
+        "title": "Smart segments",
+        "chips": ["VIP", "New", "At-risk", "Regulars"]
+      }
+    },
+    {
+      "id": "analytics",
+      "role": "social-proof",
+      "narration": "Track delivery and opens — and see five times the ROI.",
+      "heading": "98% open. 5× the ROI.",
+      "layout": "lower-third",
+      "visual": {
+        "kind": "video",
+        "source": "ai",
+        "prompt": "abstract glowing analytics with gently rising delivery and open-rate curves and floating message and check icons, emerald bokeh, premium data-driven feeling, cinematic, no text, no numbers, no readable text"
+      },
+      "overlay": {
+        "kind": "kpis",
+        "items": [
+          { "value": "98%", "label": "Open rate" },
+          { "value": "5×", "label": "ROI vs email" },
+          { "value": "< 3 min", "label": "To launch" }
+        ]
+      }
+    },
+    {
+      "id": "cta",
+      "role": "cta",
+      "narration": "Become a founding partner and get 20% off for life at Reppaxio dot com.",
+      "heading": "Become a founding partner",
+      "subheading": "20% off for life · join the waitlist · repaxio.com",
+      "layout": "center",
+      "visual": { "kind": "slide" },
+      "showLogo": true,
+      "captionFixups": [
+        { "match": ["Reppaxio", "dot", "com"], "replace": "Repaxio.com" }
+      ]
+    }
+  ]
+}

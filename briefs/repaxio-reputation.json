@@ -1,0 +1,25 @@
+{
+  "product": "Repaxio Reputation",
+  "valueProp": "Win the reviews that win you customers.",
+  "features": [
+    "Every review from Google, Yelp and Facebook in one place",
+    "AI-drafted replies in your brand voice",
+    "Turn happy customers into 5-star reviews"
+  ],
+  "audience": "multi-location restaurants, retail, and service businesses",
+  "tone": "confident, trustworthy, modern",
+  "cta": "Become a founding partner",
+  "website": "repaxio.com",
+  "themeId": "repaxio-reputation",
+  "preset": "Landscape-1080p",
+  "targetSeconds": 32,
+  "footageMode": "ai",
+  "videoProvider": "wan",
+  "voiceId": "21m00Tcm4TlvDq8ikWAM",
+  "brandAssets": {
+    "logo": "images/repaxio-logo.svg",
+    "logoSize": 200,
+    "screenshots": ["images/repaxio/reviews-dashboard.jpg"]
+  },
+  "musicSrc": "audio/sample-music.mp3"
+}

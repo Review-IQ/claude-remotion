@@ -1,0 +1,22 @@
+{
+  "product": "Repaxio",
+  "name": "every-review-visit-text-one-record",
+  "valueProp": "Every review, visit, and message in one customer record.",
+  "features": [
+    "Every channel flows into one profile",
+    "Customer 360 — the whole history in one view",
+    "No more data scattered across tools"
+  ],
+  "audience": "multi-location and data-conscious local business owners",
+  "tone": "clear, reassuring, modern",
+  "cta": "Visit repaxio.com now for early-bird benefits",
+  "website": "repaxio.com",
+  "themeId": "repaxio-engagement",
+  "preset": "Portrait-1080p",
+  "targetSeconds": 20,
+  "footageMode": "ai",
+  "videoProvider": "wan",
+  "voiceId": "21m00Tcm4TlvDq8ikWAM",
+  "brandAssets": { "logo": "images/repaxio-logo.svg", "logoSize": 200 },
+  "musicSrc": "audio/sample-music.mp3"
+}
