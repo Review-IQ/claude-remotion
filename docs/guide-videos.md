@@ -58,6 +58,7 @@ highlights timed to the words, burned-in captions, and a closing card. Voice: El
    pnpm guides:render --qa C:/temp/guide-qa      # a still just after every highlight, to look through
    pnpm guides:render                            # all MP4s + thumbnails; or --guide/--only
    pnpm guides:render --portrait --only 01-overview   # 1080×1920 variant (same manifest, tall frame)
+   pnpm guides:render --thumbs-only              # only the thumbnails (title card, no captions)
    ```
 
    Renders are stills plus audio, so they run with 8 workers (`RENDER_CONCURRENCY`); a 2-minute video takes about

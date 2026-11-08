@@ -14,9 +14,10 @@ import { guideDurationInFrames, type GuideManifest, type GuideScene } from "./ty
  * scripts/guides/build.ts): a title card, screens with a camera that pans and zooms to what the narration is about
  * and numbered highlights timed to the words, burned-in captions, and a closing card.
  */
-export type GuideVideoProps = { manifestSrc: string; portrait?: boolean } & Partial<GuideManifest>;
+/** `thumbnail` hides the captions (for the still rendered as the video's thumbnail). */
+export type GuideVideoProps = { manifestSrc: string; portrait?: boolean; thumbnail?: boolean } & Partial<GuideManifest>;
 
-const SceneBody: React.FC<{ manifest: GuideManifest; scene: GuideScene }> = ({ manifest, scene }) => {
+const SceneBody: React.FC<{ manifest: GuideManifest; scene: GuideScene; captions: boolean }> = ({ manifest, scene, captions }) => {
   const { fps } = useVideoConfig();
   return (
     <AbsoluteFill>
@@ -24,7 +25,7 @@ const SceneBody: React.FC<{ manifest: GuideManifest; scene: GuideScene }> = ({ m
       {scene.kind === "title" ? <TitleCard manifest={manifest} scene={scene} /> : null}
       {scene.kind === "screen" ? <ScreenView scene={scene} /> : null}
       {scene.kind === "outro" ? <OutroCard manifest={manifest} scene={scene} /> : null}
-      <Captions cues={scene.cues} />
+      {captions ? <Captions cues={scene.cues} /> : null}
       {scene.audio ? (
         <Sequence from={Math.round(scene.audio.start * fps)} layout="none">
           <Audio src={staticFile(scene.audio.src)} />
@@ -59,7 +60,7 @@ export const GuideVideo: React.FC<GuideVideoProps> = (props) => {
           <React.Fragment key={i}>
             {i > 0 ? <TransitionSeries.Transition presentation={fade()} timing={linearTiming({ durationInFrames: m.transitionFrames })} /> : null}
             <TransitionSeries.Sequence durationInFrames={frames[i]}>
-              <SceneBody manifest={m} scene={scene} />
+              <SceneBody manifest={m} scene={scene} captions={!props.thumbnail} />
             </TransitionSeries.Sequence>
           </React.Fragment>
         ))}
@@ -83,7 +84,7 @@ export const calculateGuideMetadata: CalculateMetadataFunction<GuideVideoProps> 
   // The portrait variant is the same manifest on a turned frame.
   const [width, height] = props.portrait ? [Math.min(m.width, m.height), Math.max(m.width, m.height)] : [m.width, m.height];
   return {
-    props: { ...m, width, height, manifestSrc: props.manifestSrc, portrait: props.portrait },
+    props: { ...m, width, height, manifestSrc: props.manifestSrc, portrait: props.portrait, thumbnail: props.thumbnail },
     durationInFrames: guideDurationInFrames(m),
     fps: m.fps,
     width,
