@@ -40,7 +40,10 @@
     "build": "remotion bundle",
     "upgrade": "remotion upgrade",
     "lint": "eslint src && tsc",
-    "generate": "tsx src/auto/pipeline/generate.ts"
+    "generate": "tsx src/auto/pipeline/generate.ts",
+    "guides:capture": "node tools/guide-capture/capture.mjs",
+    "guides:build": "tsx scripts/guides/build.ts",
+    "guides:render": "tsx scripts/guides/render.ts"
   },
   "sideEffects": [
     "*.css"

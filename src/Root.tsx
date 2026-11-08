@@ -19,6 +19,7 @@ import { MyVideo } from "./compositions/my-video/Composition";
 import { ElectricCars } from "./compositions/electric-cars/Composition";
 import { AutoPromo, calculateAutoPromoMetadata } from "./auto/AutoPromo";
 import { manifestSchema } from "./auto/manifest";
+import { GuideCompositions } from "./guides/registry";
 import { saasSampleManifest } from "./auto/samples/saas-sample";
 import { VIDEO_CONFIG, getDurationInFrames } from "./config";
 import {
@@ -52,6 +53,9 @@ export const RemotionRoot: React.FC = () => {
             calculateMetadata={calculateAutoPromoMetadata}
           />
         </Folder>
+
+        {/* Narrated user-guide tutorials from real app screens (docs/guide-videos.md). */}
+        <GuideCompositions />
 
         {/* Example compositions for reference */}
         <Folder name="Examples">
