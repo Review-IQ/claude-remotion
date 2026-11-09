@@ -2,10 +2,11 @@ import React from "react";
 import { Composition, Folder } from "remotion";
 import automations from "../../guides/automations.json";
 import commerceConnect from "../../guides/commerce-connect.json";
+import sellingInChat from "../../guides/selling-in-chat.json";
 import { GuideVideo, calculateGuideMetadata } from "./GuideVideo";
 
 /** The narration scripts (guides/*.json). Each video becomes a composition: guide-<guide>-<slug>. */
-export const GUIDE_SCRIPTS = [automations, commerceConnect] as { guide: string; videos: { slug: string }[] }[];
+export const GUIDE_SCRIPTS = [automations, commerceConnect, sellingInChat] as { guide: string; videos: { slug: string }[] }[];
 
 export const guideCompositionId = (guide: string, slug: string, portrait = false) =>
   `guide-${guide}-${slug}${portrait ? "-portrait" : ""}`;

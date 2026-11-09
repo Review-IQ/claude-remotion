@@ -10,7 +10,7 @@
  *   - builds the caption lines from the word timings ("Reppaxio" is spoken, "Repaxio" is shown).
  * It writes public/guides/<guide>/manifests/<slug>.json (what GuideVideo renders) and out/guides/<guide>/<slug>.srt.
  *
- *   pnpm guides:build                          every video of both guides
+ *   pnpm guides:build                          every video of every guide
  *   pnpm guides:build --guide automations --only 02-first-automation
  *   pnpm guides:build --dry-run                no ElevenLabs calls: estimated timings, silent (to check layout)
  *
@@ -396,7 +396,7 @@ function writeSrt(m: GuideManifest, file: string) {
 
 async function main() {
   loadEnv();
-  const guides = ["automations", "commerce-connect"].filter((g) => !onlyGuide || g === onlyGuide);
+  const guides = ["automations", "commerce-connect", "selling-in-chat"].filter((g) => !onlyGuide || g === onlyGuide);
   for (const name of guides) {
     const g: GuideScript = JSON.parse(readFileSync(join(ROOT, "guides", `${name}.json`), "utf8"));
     for (const [i, v] of g.videos.entries()) {

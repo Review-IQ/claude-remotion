@@ -1,12 +1,12 @@
 # Guide videos
 
-Narrated tutorials for Repaxio's user guides (Automations and Commerce Connect), built from the real app screens in
+Narrated tutorials for Repaxio's user guides (Automations, Commerce Connect and Selling in chat), built from the real app screens in
 demo mode: a title card, screens with a camera that pans and zooms to what the narration is talking about, numbered
 highlights timed to the words, burned-in captions, and a closing card. Voice: ElevenLabs Rachel.
 
 | What | Where |
 | --- | --- |
-| Narration and highlights (edit these) | `guides/automations.json`, `guides/commerce-connect.json` |
+| Narration and highlights (edit these) | `guides/automations.json`, `guides/commerce-connect.json`, `guides/selling-in-chat.json` |
 | Composition | `src/guides/` (`GuideVideo.tsx`, `components/`, `camera.ts`); in Studio under **Compositions → Guides** |
 | Screen capture | `tools/guide-capture/` (re-uses Review-BE's `docs/user-guides/tools/screenshots`) |
 | Build and render | `scripts/guides/build.ts`, `scripts/guides/render.ts` |
@@ -26,14 +26,24 @@ highlights timed to the words, burned-in captions, and a closing card. Voice: El
 
    `node_modules` is shared through the junction, and so is Vite's dependency cache (`node_modules/.vite`). If other
    worktrees run Vite at the same time, give this one its own `cacheDir` (a local `vite.*.config.ts` that merges
-   `cacheDir` into `vite.config.ts`, passed with `--config`) so it doesn't rewrite theirs.
+   `cacheDir` into `vite.config.ts`, passed with `--config`) so it doesn't rewrite theirs. The config can live outside
+   the checkout, for example in a temp folder (it imports the checkout's `vite.config.ts` by its absolute path and
+   returns `{ ...base(env), cacheDir }`). If port 5190 is taken by another session, use another port and set
+   `SHOTS_ORIGIN` (for example `http://127.0.0.1:5191`) for the capture.
 
 2. **Capture the screens** (Puppeteer from any folder where `npm install puppeteer` ran):
 
    ```sh
    PUPPETEER_DIR=C:/path/with/puppeteer pnpm guides:capture --review-be C:/myStuff/Review/Review-BE-video automations
    PUPPETEER_DIR=C:/path/with/puppeteer pnpm guides:capture --review-be C:/myStuff/Review/Review-BE-video commerce-connect
+   PUPPETEER_DIR=C:/path/with/puppeteer pnpm guides:capture --review-be C:/myStuff/Review/Review-BE-video selling-in-chat
    ```
+
+   **Selling in chat** takes its screens from three of Review-BE's scripts: `whatsapp-selling.mjs` (India),
+   `text-to-buy.mjs` (the US; it switches the demo to the US business itself, so one client started without
+   `VITE_DEMO_SELLING` serves both) and `automations.mjs`'s `selling` target (the India **Send products** step and its
+   Results tiles). Name single targets as `script:target`, for example `whatsapp-selling:card text-to-buy:picker`.
+   It needs a Review-BE checkout with the S6 screenshot scripts (`feat/selling-us-text-to-buy` or later).
 
    This copies Review-BE's own screenshot scripts to a temp folder and patches them there: no pointers are drawn, every
    pointer's box is recorded in a JSON next to the PNG, along with every visible text and its box, and the pictures are
@@ -50,7 +60,8 @@ highlights timed to the words, burned-in captions, and a closing card. Voice: El
    ```
 
    Each scene's narration is cached by a hash of its text and voice settings, so only edited scenes cost ElevenLabs
-   characters. All 16 videos together are about 23,000 characters. `ELEVENLABS_API_KEY` comes from `.env`.
+   characters. The first 16 videos (Automations and Commerce Connect) were about 23,000 characters; the nine Selling in
+   chat videos about 10,000. `ELEVENLABS_API_KEY` comes from `.env`.
 
 4. **Check, then render:**
 

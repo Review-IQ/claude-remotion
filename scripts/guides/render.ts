@@ -57,7 +57,7 @@ async function main() {
   const concurrency = Number(optionalEnv("RENDER_CONCURRENCY") ?? "8");
   console.log("Bundling…");
   const serveUrl = await bundle({ entryPoint: join(ROOT, "src", "index.ts"), webpackOverride: enableTailwind });
-  for (const guide of ["automations", "commerce-connect"]) {
+  for (const guide of ["automations", "commerce-connect", "selling-in-chat"]) {
     if (onlyGuide && guide !== onlyGuide) continue;
     const script = JSON.parse(readFileSync(join(ROOT, "guides", `${guide}.json`), "utf8")) as { videos: { slug: string }[] };
     for (const { slug } of script.videos) {

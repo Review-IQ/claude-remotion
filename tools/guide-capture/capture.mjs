@@ -11,6 +11,7 @@
 // Usage (the demo-mode client must be running, see docs/guide-videos.md):
 //   node tools/guide-capture/capture.mjs --review-be C:\myStuff\Review\Review-BE-video automations [target ...]
 //   node tools/guide-capture/capture.mjs --review-be C:\myStuff\Review\Review-BE-video commerce-connect [target ...]
+//   node tools/guide-capture/capture.mjs --review-be C:\myStuff\Review\Review-BE-video selling-in-chat [script:target ...]
 //
 // Env: PUPPETEER_DIR (a folder whose node_modules has puppeteer), SHOTS_ORIGIN (default http://127.0.0.1:5190),
 //      SHOTS_DSF (default 3).
@@ -20,32 +21,70 @@ import os from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
+/**
+ * Each guide's screens come from one or more of Review-BE's screenshot scripts: script name → the targets taken by
+ * default. The admin-panel targets need the staff admin panel and show staff-only screens: not used in the videos.
+ */
+const GUIDES = {
+  automations: { automations: ['first-run', 'list', 'builder', 'results', 'pages', 'on-hold', 'inbox'] },
+  'commerce-connect': {
+    'commerce-connect': ['integrations', 'disconnect', 'woocommerce', 'shopify', 'shiprocket', 'ship24', 'couriers', 'wizard', 'builder', 'inbox', 'tracking'],
+  },
+  // Selling in chat: India (whatsapp-selling.mjs), the US (text-to-buy.mjs, which switches the demo to the US business
+  // itself, so one client serves both), and the India Send products step with its Results tiles (automations.mjs).
+  'selling-in-chat': {
+    'whatsapp-selling': [
+      'card', 'connect', 'items', 'stores', 'disconnect', 'origin', 'inbox-cart', 'picker', 'picker-closed', 'ai-suggestion', 'error',
+      'checkout', 'cart-changes', 'cart-waiting', 'cart-razorpay', 'cart-paid', 'cart-needs-you',
+      'delivery', 'payment-setups', 'cart-paid-in-whatsapp', 'cart-payment-failed', 'cart-refund', 'cart-refunds', 'cart-shipping-needs-you',
+    ],
+    'text-to-buy': ['card', 'empty', 'items', 'stores', 'inbox', 'picker', 'picker-links', 'picker-blocked', 'ai-suggestion', 'step', 'results'],
+    automations: ['selling'],
+  },
+};
+
 const REPO = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '..');
 const args = process.argv.slice(2);
 const at = args.indexOf('--review-be');
 if (at === -1 || !args[at + 1]) {
-  console.error('Usage: node tools/guide-capture/capture.mjs --review-be <Review-BE checkout> <automations|commerce-connect> [target ...]');
+  console.error(`Usage: node tools/guide-capture/capture.mjs --review-be <Review-BE checkout> <${Object.keys(GUIDES).join('|')}> [target ...]`);
   process.exit(1);
 }
 const reviewBe = path.resolve(args[at + 1]);
 const rest = args.filter((_, i) => i !== at && i !== at + 1);
 const guide = rest.shift();
-if (!['automations', 'commerce-connect'].includes(guide)) {
-  console.error(`Unknown guide "${guide}". Use automations or commerce-connect.`);
+if (!GUIDES[guide]) {
+  console.error(`Unknown guide "${guide}". Use ${Object.keys(GUIDES).join(', ')}.`);
   process.exit(1);
 }
-// The admin-panel targets need the staff admin panel and show staff-only screens: not used in the videos.
-const DEFAULT_TARGETS = {
-  automations: ['first-run', 'list', 'builder', 'results', 'pages', 'on-hold', 'inbox'],
-  'commerce-connect': ['integrations', 'disconnect', 'woocommerce', 'shopify', 'shiprocket', 'ship24', 'couriers', 'wizard', 'builder', 'inbox', 'tracking'],
-};
-const targets = rest.length ? rest : DEFAULT_TARGETS[guide];
+const scripts = Object.keys(GUIDES[guide]);
+const targets = rest.length ? rest : scripts.flatMap(s => GUIDES[guide][s].map(t => (scripts.length > 1 ? `${s}:${t}` : t)));
+/**
+ * The targets each script takes. A guide built from one script takes plain names; a guide built from several takes
+ * "script:target" (both whatsapp-selling.mjs and text-to-buy.mjs have a "card"). Names starting "x-" are extras.
+ */
+const perScript = new Map();
+for (const t of targets.filter(t => !t.startsWith('x-'))) {
+  const [script, name] = t.includes(':') ? t.split(':') : [scripts.length === 1 ? scripts[0] : null, t];
+  if (!script || !GUIDES[guide][script]) {
+    console.error(`Target "${t}": write it as script:target, with script one of ${scripts.join(', ')}.`);
+    process.exit(1);
+  }
+  perScript.set(script, [...(perScript.get(script) ?? []), name]);
+}
 
 const src = path.join(reviewBe, 'docs', 'user-guides', 'tools', 'screenshots');
+// An older checkout may not have every script yet; only the guide's own ones (and lib.mjs) must be there.
+const ALL_SCRIPTS = ['automations', 'commerce-connect', 'whatsapp-selling', 'text-to-buy'];
+const needed = [...new Set(['lib.mjs', 'automations.mjs', ...scripts.map(s => `${s}.mjs`)])].filter(f => !fs.existsSync(path.join(src, f)));
+if (needed.length) {
+  console.error(`capture: ${src} has no ${needed.join(', ')} (use a newer Review-BE checkout).`);
+  process.exit(1);
+}
 const work = fs.mkdtempSync(path.join(os.tmpdir(), 'guide-capture-'));
 // Copies with LF line endings (a Windows checkout may have CRLF), so the patches below match.
-for (const f of ['lib.mjs', 'automations.mjs', 'commerce-connect.mjs']) {
-  fs.writeFileSync(path.join(work, f), fs.readFileSync(path.join(src, f), 'utf8').replace(/\r\n/g, '\n'));
+for (const f of ['lib.mjs', ...ALL_SCRIPTS.map(s => `${s}.mjs`)]) {
+  if (fs.existsSync(path.join(src, f))) fs.writeFileSync(path.join(work, f), fs.readFileSync(path.join(src, f), 'utf8').replace(/\r\n/g, '\n'));
 }
 
 /** Replaces `from` once, and fails loudly if the upstream script changed so the patch no longer applies. */
@@ -154,17 +193,19 @@ const env = {
   SHOTS_MAX_KB: '1000000',
   SHOTS_OUT: out,
 };
-// Targets named "x-…" are this repo's extra screens (extras-<guide>.mjs); the rest are the guide script's own.
+// Targets named "x-…" are this repo's extra screens (extras-<guide>.mjs); the rest are the guide scripts' own.
 const here = path.dirname(fileURLToPath(import.meta.url));
 const extrasFile = path.join(here, `extras-${guide}.mjs`);
 if (fs.existsSync(extrasFile)) fs.copyFileSync(extrasFile, path.join(work, `extras-${guide}.mjs`));
 const extraTargets = rest.length ? targets.filter(t => t.startsWith('x-')) : (fs.existsSync(extrasFile) ? ['--all'] : []);
-const upstreamTargets = targets.filter(t => !t.startsWith('x-'));
 
 console.log(`capture: ${guide} [${targets.join(', ')}] -> ${path.relative(REPO, out)}`);
 let status = 0;
-if (upstreamTargets.length) {
-  status ||= spawnSync(process.execPath, [path.join(work, `${guide}.mjs`), ...upstreamTargets], { env, stdio: 'inherit', cwd: work }).status ?? 1;
+// Every script runs, even after one fails, so one changed screen doesn't hold up the rest.
+for (const [script, names] of perScript) {
+  const code = spawnSync(process.execPath, [path.join(work, `${script}.mjs`), ...names], { env, stdio: 'inherit', cwd: work }).status ?? 1;
+  if (code) console.log(`! ${script}.mjs exited with ${code}`);
+  status ||= code;
 }
 if (extraTargets.length) {
   const argv = extraTargets[0] === '--all' ? [] : extraTargets;

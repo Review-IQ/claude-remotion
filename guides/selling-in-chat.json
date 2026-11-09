@@ -1,0 +1,333 @@
+{
+  "guide": "selling-in-chat",
+  "feature": "Selling in chat",
+  "footnote": "Repaxio's team turns Selling in chat on for your business. It's sold with the Growth, Professional and Enterprise plans, and works on any plan once it's on. Questions? Your Repaxio account manager can help.",
+  "captionFixups": [["Reppaxio", "Repaxio"], ["U-P-I", "UPI"]],
+  "videos": [
+    {
+      "slug": "01-overview",
+      "title": "Selling in chat at a glance",
+      "subtitle": "Your store's products, sold in your customer chats",
+      "scenes": [
+        { "title": true, "say": "Here's a quick tour of Selling in chat in Reppaxio." },
+        {
+          "screen": "products-on-whatsapp-card",
+          "label": "India · Integrations → Products on WhatsApp",
+          "say": "In India, your Shopify or WooCommerce products go into a WhatsApp catalog, and Reppaxio keeps it in step with your store. {4} New products, prices and stock reach WhatsApp within minutes. {6+7+8+9} And the card shows the last thirty days, from product messages to carts, orders and revenue."
+        },
+        {
+          "screen": "inbox-cart",
+          "label": "India · Inbox",
+          "say": "{2} Your team sends products from the Inbox, each with its photo and price. {3} Buyers fill a cart and send it to you, without leaving WhatsApp."
+        },
+        {
+          "screen": "cart-paid-in-whatsapp",
+          "label": "India · Checkout in the chat",
+          "say": "Reppaxio checks the cart with your store, adds delivery, and creates the order there. {3} Buyers pay you: on your store's checkout, your own Razorpay link, or right inside WhatsApp. Reppaxio never holds the money."
+        },
+        {
+          "screen": "us-products-card",
+          "label": "US · Integrations → Products for text-to-buy",
+          "say": "In the US, it's text-to-buy. {2} Choose the stores you text from, and Reppaxio keeps their products ready. {7+8+9+10} Then see how many texts were tapped, and the orders and revenue they brought."
+        },
+        {
+          "screen": "us-inbox-texted",
+          "label": "US · Inbox",
+          "say": "{1} A text has short links to your products, or one link that opens your store's checkout with the items. {4} When the customer orders, the order is linked back to the text."
+        },
+        {
+          "outro": true,
+          "heading": "Selling in chat, at a glance",
+          "next": "Your products on WhatsApp",
+          "say": "Reppaxio's team turns Selling in chat on for your business; there's nothing to request in the app. It comes with the Growth, Professional and Enterprise plans, and once it's on, it works on any plan. Next, let's put your products on WhatsApp."
+        }
+      ]
+    },
+    {
+      "slug": "02-products-on-whatsapp",
+      "title": "Your products on WhatsApp",
+      "subtitle": "Connect a catalog, and keep it in step (India)",
+      "scenes": [
+        { "title": true, "backdrop": "products-on-whatsapp-card", "say": "Let's put your store's products on WhatsApp. Only Owners and Admins can do this." },
+        {
+          "screen": "connect-empty",
+          "label": "Integrations → Products on WhatsApp",
+          "say": "Once Reppaxio's team has turned Selling in chat on, open Integrations. {1 click} Under Products on WhatsApp, select Connect a catalog."
+        },
+        {
+          "screen": "connect-catalog",
+          "label": "Connect a catalog",
+          "say": "{1} First, the WhatsApp account that sells. Meta allows one catalog per account. {2} Then pick a catalog you gave Reppaxio, {3} or let Reppaxio create a new one in your Meta business. {4} Tick the stores that feed it. {5 click} Then select Connect catalog. Reppaxio links it, turns on the cart and the catalog icon, and starts sending your products."
+        },
+        {
+          "screen": "products-on-whatsapp-card",
+          "label": "The Products on WhatsApp card",
+          "say": "{1} The card shows how your catalog is doing. {2+3} The numbers it sells on, and the stores that feed it. {4} Items synced. Each size or colour is its own item. {5} Not accepted shows the items Meta refused. {13} Changes in your store arrive within minutes, with a full check every night. {14} And Sync now reads everything again, whenever you want."
+        },
+        {
+          "screen": "items-not-accepted",
+          "label": "Items not accepted",
+          "say": "Meta reviews every item before buyers see it. {2} When it rejects one, {3} Reppaxio says why in plain words, and how to fix it. {4} Not sent means something Meta needs is missing in your store. {5} Fix it in your store, and Reppaxio sends it again by itself."
+        },
+        {
+          "screen": "origin",
+          "label": "Where are your products made?",
+          "say": "Meta asks businesses in India where their items are made. {1} Answer once, for the whole catalog. {3+4} For goods made in another country, add the importer's name and address. Reppaxio never guesses: it only sends what you choose here."
+        },
+        {
+          "outro": true,
+          "heading": "Your products are on WhatsApp",
+          "next": "Send products from the Inbox",
+          "say": "Next, let's send products to buyers from your Inbox."
+        }
+      ]
+    },
+    {
+      "slug": "03-send-products",
+      "title": "Send products from the Inbox",
+      "subtitle": "Product messages and carts in the chat (India)",
+      "scenes": [
+        { "title": true, "backdrop": "inbox-product-picker", "say": "Your team can send products to buyers right from the Inbox." },
+        {
+          "screen": "inbox-cart",
+          "label": "Inbox",
+          "say": "Here's a buyer's chat. {1} When she taps Message business on a product, you see which one she asked about. {2} Products you send show with their photos and prices. {3} And her cart arrives as a card, with every item and the total. {6 click} To send products, select the shopping bag."
+        },
+        {
+          "screen": "inbox-product-picker",
+          "label": "Send products",
+          "say": "{1} Send one product, up to thirty, or your whole catalog. {2+3} Search, or pick one of your store's collections. {5} Only products in stock and approved by Meta are listed. {6} Add a heading and a message, {7 click} then send. Several products go as one message, grouped by your collections."
+        },
+        {
+          "screen": "inbox-picker-window-closed",
+          "label": "After 24 hours",
+          "say": "{1} WhatsApp only lets you send products for free within twenty-four hours of the buyer's last message. {2} After that, products go in an approved Marketing template, {4} and only to buyers who agreed to your offers."
+        },
+        {
+          "outro": true,
+          "heading": "Products, sent from the Inbox",
+          "next": "Checkout in the chat",
+          "say": "Next, let's see what happens when a buyer sends a cart."
+        }
+      ]
+    },
+    {
+      "slug": "04-checkout",
+      "title": "Checkout in the chat",
+      "subtitle": "From a cart to an order in your store (India)",
+      "scenes": [
+        { "title": true, "backdrop": "cart-waiting-for-payment", "say": "When a buyer sends a cart, Reppaxio takes it from there, in the chat." },
+        {
+          "screen": "how-buyers-pay",
+          "label": "How buyers pay",
+          "say": "First, choose how buyers pay: select Change next to How buyers pay, on the card. {1} Your store's checkout works for every store, with cash on delivery if you offer it. {2} Or your own Razorpay link. {3} Or paying inside WhatsApp. {6+7} Choose how long items are held, and when the one reminder goes. {8} And send the messages in English or Hindi."
+        },
+        {
+          "screen": "cart-what-changed",
+          "label": "The cart, checked with your store",
+          "say": "Reppaxio checks every price and stock level with your store. {1} If a price changed since the buyer saw it, {2} or an item isn't in your store any more, the buyer is told plainly, {4} and asked to confirm the new total."
+        },
+        {
+          "screen": "cart-waiting-for-payment",
+          "label": "Waiting for payment",
+          "say": "Then Reppaxio creates the order in your store, so the items are held, and sends the buyer a Review and pay button. {2} You see the totals, with delivery. {4} How long the items are held. {5} And a link to the order in your store. {6} You can resend the pay link, {7} or cancel the cart."
+        },
+        {
+          "screen": "cart-razorpay-link",
+          "label": "With your Razorpay link",
+          "say": "{1} With your Razorpay link, or for a WooCommerce store, the buyer first sends a delivery address, in WhatsApp's own form. {3} The card always shows how the buyer pays."
+        },
+        {
+          "screen": "cart-paid",
+          "label": "Paid",
+          "say": "{1} When the buyer pays, {2} they get one confirmation in the chat, {3} and the order is complete in your store. From then on, your usual shipping updates go out."
+        },
+        {
+          "screen": "cart-needs-you",
+          "label": "When an order needs you",
+          "say": "{1} If something goes wrong, the cart says what, and what to do. The buyer is told someone will reply, and your team gets a notification. {2 click} Fix it, then select Try again."
+        },
+        {
+          "outro": true,
+          "heading": "That's checkout in the chat",
+          "next": "Pay inside WhatsApp",
+          "say": "Next, let's look at delivery charges, and paying inside WhatsApp."
+        }
+      ]
+    },
+    {
+      "slug": "05-pay-inside-whatsapp",
+      "title": "Pay inside WhatsApp",
+      "subtitle": "Delivery charges, payment setups and refunds (India)",
+      "scenes": [
+        { "title": true, "backdrop": "cart-paid-in-whatsapp", "say": "Buyers can pay without leaving WhatsApp, and delivery is never left out." },
+        {
+          "screen": "delivery-charges",
+          "label": "How buyers pay → Delivery charges",
+          "say": "Under How buyers pay, choose how delivery is charged. {1} By default, Reppaxio asks your store what delivery costs to the buyer's address, and takes the cheapest rate. {2} Add a charge for when your store has no rate. {3+4+5} Or choose free delivery, a flat charge, or free above an amount. {6} If an older WooCommerce plugin can't answer, Reppaxio tells you to update it."
+        },
+        {
+          "screen": "payment-setups",
+          "label": "Payments in WhatsApp",
+          "say": "To take payments inside WhatsApp, set up your own Razorpay or PayU account in WhatsApp Manager, once. {1} Your setups show on the card. Active ones can take payments. {2} This one still needs its test payment. {4 click} Check again reads them as soon as you've finished."
+        },
+        {
+          "screen": "cart-paid-in-whatsapp",
+          "label": "Paid inside WhatsApp",
+          "say": "The buyer pays by U-P-I, card or net banking, and the money goes straight to your account. {1} Delivery is its own line. {3} You see the gateway, how they paid, and the payment ID. {4} And the order updates sent in the chat. {6 click} Owners and Admins can refund from here."
+        },
+        {
+          "screen": "cart-payment-failed",
+          "label": "A payment that didn't go through",
+          "say": "{2} If a payment doesn't go through, the buyer is told once, plainly, and can pay again on the same message. {3} Send order again cancels the open one first, so nothing is ever charged twice."
+        },
+        {
+          "screen": "cart-refund",
+          "label": "Refund",
+          "say": "{2+3} Refund all of it, or part. {4} Enter the amount you want to refund, {6} and the money goes back to the buyer's U-P-I, card or bank. {7} A refund you make in your store goes back the same way."
+        },
+        {
+          "outro": true,
+          "heading": "Paid inside WhatsApp",
+          "next": "Automations and the AI Front Desk",
+          "say": "Next, let's send products automatically, with automations and the AI Front Desk."
+        }
+      ]
+    },
+    {
+      "slug": "06-automations-and-ai",
+      "title": "Automations and AI suggestions",
+      "subtitle": "The Send products step and Recommend products",
+      "scenes": [
+        { "title": true, "backdrop": "builder-send-products", "say": "Products can go out by themselves too, from an automation or the AI Front Desk." },
+        {
+          "screen": "builder-send-products",
+          "label": "Builder → Send products (WhatsApp)",
+          "say": "In the builder, add the Send products step from the Messages group. {1} Choose products you pick, a collection, your best sellers in stock, or your newest. {3} Write the heading and the message. {4+5} After twenty-four hours, only an approved Marketing template can carry products. If nothing's in stock when the step runs, it's skipped, and the run log says why."
+        },
+        {
+          "screen": "us-send-products-step",
+          "label": "Builder → Send products (SMS, US)",
+          "say": "In the US, the same step texts links. {2} Up to five products, {3} as product links or one cart link. {5} A text of products is an offer, so it goes only to customers who agreed to marketing texts, not at night, and within your frequency cap."
+        },
+        {
+          "screen": "inbox-ai-suggestion",
+          "label": "AI Front Desk · Suggest",
+          "say": "When a buyer asks for something, the AI Front Desk can recommend products, and only ones in stock. {1} In Suggest mode, its reply comes {2} with the products to send. {3 click} Send products opens the picker with them chosen, so you can check them first."
+        },
+        {
+          "screen": "us-ai-suggestion",
+          "label": "AI Front Desk · by text",
+          "say": "{2} By text, it suggests product links the same way, {3} and Text products sends them. In Auto mode, from the Growth plan up, the AI Front Desk sends them by itself."
+        },
+        {
+          "outro": true,
+          "heading": "Products, sent automatically",
+          "next": "Text-to-buy in the US",
+          "say": "Next, let's set up text-to-buy in the US."
+        }
+      ]
+    },
+    {
+      "slug": "07-text-to-buy",
+      "title": "Text-to-buy",
+      "subtitle": "Choose the stores you text from (US)",
+      "scenes": [
+        { "title": true, "backdrop": "us-products-card", "say": "In the US, Selling in chat texts your customers links to your store. Here's how to set it up." },
+        {
+          "screen": "us-products-empty",
+          "label": "Integrations → Products for text-to-buy",
+          "say": "Once Reppaxio's team has turned Selling in chat on, open Integrations. {1 click} Under Products for text-to-buy, select Choose stores."
+        },
+        {
+          "screen": "us-stores",
+          "label": "Stores you text from",
+          "say": "{1+2} Tick the stores whose products you want to text. {3} A store that can only take product links says why. Here, its WooCommerce plugin needs updating for cart links. {4 click} Save stores, and Reppaxio copies their products."
+        },
+        {
+          "screen": "us-products-card",
+          "label": "The Products for text-to-buy card",
+          "say": "{1} The card shows the status. {2} A store with cart links on, {3} and one that needs the newer plugin. {4} The products ready to text. {5} The ones out of stock, which come back when you restock. {6} And the ones that aren't ready yet. {12} Changes in your store arrive within minutes, and everything is checked again every night."
+        },
+        {
+          "screen": "us-items-not-ready",
+          "label": "Not ready",
+          "say": "{3} Each product that can't be texted says why, like a missing price, {4} or no page on your store's website. {5} Fix it in your store, and Reppaxio picks it up within minutes."
+        },
+        {
+          "outro": true,
+          "heading": "Your products are ready to text",
+          "next": "Text products to customers",
+          "say": "Next, let's text products to a customer."
+        }
+      ]
+    },
+    {
+      "slug": "08-text-products",
+      "title": "Text products to customers",
+      "subtitle": "Product links and cart links (US)",
+      "scenes": [
+        { "title": true, "backdrop": "us-text-products", "say": "Here's how your team texts products from the Inbox." },
+        {
+          "screen": "us-inbox-texted",
+          "label": "Inbox · SMS",
+          "say": "{1} Here's a text as the customer got it: your business's name, each product with a short link, and how to opt out. {3} You see how often the links were tapped, {4} and the order it led to. {6 click} To text products, select the bag button."
+        },
+        {
+          "screen": "us-text-products",
+          "label": "Text products",
+          "say": "{3} Pick products in stock. {4} Send a link to each product, or one cart link that opens your checkout with the items. {5} For a cart link, set the quantities. {6} Write your message. {7+8} The preview is exactly what the customer gets, and how many texts it's billed as. {9 click} Then send it."
+        },
+        {
+          "screen": "us-text-products-links",
+          "label": "Product links",
+          "say": "{3} A cart link needs products from one store, so here it says why it can't be used. {2} Product links still work, {4} one for each product."
+        },
+        {
+          "screen": "us-text-products-blocked",
+          "label": "When a text can't go",
+          "say": "Products are an offer. {1} So they only go to customers who agreed to marketing texts, {2} and never between nine at night and eight in the morning, their time. {3} Send stays off until nothing blocks it."
+        },
+        {
+          "outro": true,
+          "heading": "That's text-to-buy",
+          "next": "Results",
+          "say": "Next, let's see your results."
+        }
+      ]
+    },
+    {
+      "slug": "09-results",
+      "title": "Results",
+      "subtitle": "Orders and revenue from your chats",
+      "scenes": [
+        { "title": true, "backdrop": "results-selling", "say": "Here's where to see what Selling in chat brings in." },
+        {
+          "screen": "products-on-whatsapp-card",
+          "label": "India · Products on WhatsApp",
+          "say": "On the card in India, the last thirty days: {6} the product messages sent, {7} the carts that came back, {8} the orders, paid or cash on delivery, {9} and their revenue. Each step shows as a share of the one before."
+        },
+        {
+          "screen": "results-selling",
+          "label": "India · Automation results",
+          "say": "Each automation with a Send products step has its own results. {1+2} Product messages and carts, {3+4} and the orders and revenue from those carts."
+        },
+        {
+          "screen": "us-products-card",
+          "label": "US · Products for text-to-buy",
+          "say": "In the US, the card counts {7} the texts sent in the last thirty days, {8} the texts where a link was tapped, {9+10} then orders and revenue. {11} And how often links were opened, and where the texts came from."
+        },
+        {
+          "screen": "us-results",
+          "label": "US · Automation results",
+          "say": "{1} An SMS automation shows the product texts it sent, {2} how many of them had a link tapped, {3+4} and the orders and revenue they brought. These orders also count in your automations' revenue, alongside your other sales."
+        },
+        {
+          "outro": true,
+          "heading": "That's Selling in chat",
+          "say": "That's the end of the Selling in chat guide. If you have any questions, your Reppaxio account manager is happy to help."
+        }
+      ]
+    }
+  ]
+}
