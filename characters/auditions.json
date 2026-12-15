@@ -1,0 +1,68 @@
+{
+  "US narrator": {
+    "model": "eleven_multilingual_v2",
+    "note": "Warm, upbeat American; tells the story and the steps.",
+    "lines": [
+      "Meet Mimo. He runs Corner Cup Café, and he loves his customers. But replying to reviews? He never knows what to say.",
+      "Reppaxio drafts a reply in your voice. You read it, and you tap Reply. Try Reppaxio free for 30 days."
+    ],
+    "candidates": [
+      { "name": "Kristen (pick)", "id": "dfeOmy6Uay63tNhyO99j", "why": "Natural, upbeat, focused; a top commercial voice (143M characters used last year)." },
+      { "name": "Christina", "id": "BuaKXS4Sv1Mccaw3flfU", "why": "Energetic commercial read, the most used American ad voice in the library." },
+      { "name": "Bridgit", "id": "KR1TkIhkSykEjI4B0DtH", "why": "Bright, friendly, youthful." },
+      { "name": "Jessica", "id": "cgSgspJ2msm6clMCkdW9", "why": "Playful, bright, warm (built-in voice)." }
+    ]
+  },
+  "India narrator": {
+    "model": "eleven_multilingual_v2",
+    "note": "Indian English, warm and upbeat.",
+    "lines": [
+      "Meet Mimo. He runs a clothing boutique in Pune, and he loves his customers. But replying to reviews? He never knows what to say.",
+      "After every visit, Reppaxio sends your customer a WhatsApp message with your Google review link. Try Reppaxio free for 30 days."
+    ],
+    "candidates": [
+      { "name": "Ayesha (pick)", "id": "0ZOhGcBopt9S6GBK8tnj", "why": "Energetic, charismatic storyteller (156M characters used)." },
+      { "name": "Riya Rao", "id": "vYENaCJHl4vFKNDYPr8y", "why": "Confident and clear; the most used Indian narrator in the library (480M)." },
+      { "name": "Tarini", "id": "aAzJB4KWAzCZrJSxdt5x", "why": "Expressive and cheerful, from Mumbai." },
+      { "name": "Raj (male)", "id": "FwuKjlVpi0N3exead7ji", "why": "Clear, modern Indian English, made for ads and social." }
+    ]
+  },
+  "The R": {
+    "model": "eleven_v3",
+    "note": "Quick, cheerful, a little cheeky, calm under pressure. Says \"Replied!\" with a thumbs-up.",
+    "lines": ["[excited] Replied!", "[cheerful] Reply karo. Ghost bhagao!"],
+    "candidates": [
+      { "name": "Little Dude II (pick)", "id": "fBD19tfE58bkETeiwUoC", "why": "High, energetic cartoon voice with a playful, mischievous edge." },
+      { "name": "Jett", "id": "6IwYbsNENZgAB1dtBZDp", "why": "Spunky young hero with a bit of edge." },
+      { "name": "Liam (used so far)", "id": "TX3LPaxmHKxFdv7VOQHJ", "why": "Energetic social-media creator." }
+    ]
+  },
+  "Ghosted": {
+    "model": "eleven_v3",
+    "note": "Smug, theatrical, petty collector; never scary.",
+    "lines": ["[smug] Seen. Ignored. Mine.", "[wailing dramatically] Nooooo..."],
+    "candidates": [
+      { "name": "Nib (pick)", "id": "orASQhpwBqekbsFnmI9m", "why": "Mischievous trickster goblin: sassy, expressive, comic." },
+      { "name": "Callum (used so far)", "id": "N2lVS1w4EtoT3dr4eOWO", "why": "Husky trickster." }
+    ]
+  },
+  "Maya (US)": {
+    "model": "eleven_v3",
+    "note": "Warm, chatty, loyal, a little dramatic.",
+    "lines": ["[hopeful] Hello? Anyone there?", "[sulking] Fine. Next time, somewhere else."],
+    "candidates": [
+      { "name": "Bridgit (pick)", "id": "KR1TkIhkSykEjI4B0DtH", "why": "Bright, friendly, youthful." },
+      { "name": "Jessica", "id": "cgSgspJ2msm6clMCkdW9", "why": "Playful, bright, warm." },
+      { "name": "Laura", "id": "FGY2WhTYpPnrIDTdsKH5", "why": "Enthusiast with a quirky attitude." }
+    ]
+  },
+  "Maya (India)": {
+    "model": "eleven_v3",
+    "note": "The same Maya, Indian English.",
+    "lines": ["[hopeful] Hello? Anyone there?", "[sulking] Fine. Next time, somewhere else."],
+    "candidates": [
+      { "name": "Tarini (pick)", "id": "aAzJB4KWAzCZrJSxdt5x", "why": "Expressive and cheerful." },
+      { "name": "Ayesha", "id": "0ZOhGcBopt9S6GBK8tnj", "why": "Energetic and charismatic (if she isn't the narrator)." }
+    ]
+  }
+}

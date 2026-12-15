@@ -17,6 +17,9 @@ importers:
       '@remotion/cli':
         specifier: 4.0.382
         version: 4.0.382(react-dom@19.0.0(react@19.0.0))(react@19.0.0)
+      '@remotion/google-fonts':
+        specifier: 4.0.382
+        version: 4.0.382(react-dom@19.0.0(react@19.0.0))(react@19.0.0)
       '@remotion/preload':
         specifier: ^4.0.382
         version: 4.0.382
@@ -854,6 +857,9 @@ packages:
     resolution: {integrity: sha512-UcMp3Qi3zTSLHL1gtgutWqd8yv3Y4wuaw6JEM5SblUzruZbdBq2617ufxt98GaNw5XIOAQNojLc+refHZKdd6g==}
     peerDependencies:
       eslint: '>=9'
+
+  '@remotion/google-fonts@4.0.382':
+    resolution: {integrity: sha512-QflEMCbRslawW5ABbtMmPpbhecjo2jYbIH2SKF1irSpvOmnvGRN6WiGCNiwOC2TxlsutUIKW9Vl7hcLA49M/Rg==}
 
   '@remotion/licensing@4.0.382':
     resolution: {integrity: sha512-gKesOv9Eh/3SiZI2DnupPQnS3k65Q865GO/Ww5VQ6sDPeG34bzrx4t0Ky4sSCyWKn9YVsryRII+R+HPHuiGaaw==}
@@ -3553,6 +3559,13 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
       - typescript
+
+  '@remotion/google-fonts@4.0.382(react-dom@19.0.0(react@19.0.0))(react@19.0.0)':
+    dependencies:
+      remotion: 4.0.382(react-dom@19.0.0(react@19.0.0))(react@19.0.0)
+    transitivePeerDependencies:
+      - react
+      - react-dom
 
   '@remotion/licensing@4.0.382': {}
 

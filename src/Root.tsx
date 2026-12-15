@@ -20,6 +20,7 @@ import { ElectricCars } from "./compositions/electric-cars/Composition";
 import { AutoPromo, calculateAutoPromoMetadata } from "./auto/AutoPromo";
 import { manifestSchema } from "./auto/manifest";
 import { GuideCompositions } from "./guides/registry";
+import { CharacterCompositions } from "./characters/registry";
 import { saasSampleManifest } from "./auto/samples/saas-sample";
 import { VIDEO_CONFIG, getDurationInFrames } from "./config";
 import {
@@ -56,6 +57,9 @@ export const RemotionRoot: React.FC = () => {
 
         {/* Narrated user-guide tutorials from real app screens (docs/guide-videos.md). */}
         <GuideCompositions />
+
+        {/* The Repaxio cast on a stage with the product on a phone (.claude/skills/repaxio-character-video). */}
+        <CharacterCompositions />
 
         {/* Example compositions for reference */}
         <Folder name="Examples">

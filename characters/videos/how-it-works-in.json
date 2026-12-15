@@ -1,0 +1,346 @@
+{
+  "slug": "how-it-works-in",
+  "title": "How Repaxio works (India, WhatsApp)",
+  "captions": true,
+  "tail": 2.2,
+  "story": {
+    "channel": "whatsapp",
+    "business": "Kapoor Menswear, Pune",
+    "businessInitials": "KM",
+    "category": "Clothing store",
+    "rating": "4.7",
+    "reviewCount": "212",
+    "customer": "Rohan S.",
+    "customerShort": "Rohan",
+    "visits": [
+      {
+        "name": "Rohan S.",
+        "status": "Request sent"
+      },
+      {
+        "name": "Ananya K.",
+        "status": "Request sent"
+      },
+      {
+        "name": "Imran M.",
+        "status": "Sends at 7:00 PM"
+      }
+    ],
+    "request": "Hi Rohan, thank you for shopping at Kapoor Menswear today. How was your fitting? It takes a minute to share your experience on Google.",
+    "reviewLink": "g.page/r/kapoor-menswear/review",
+    "review": "Great fit, and they altered it the same day.",
+    "draftReply": "Thank you, Rohan. Do come back for the festive collection.",
+    "lowStar": {
+      "customer": "Vikram P.",
+      "review": "Had to wait 30 minutes for a trial room on Sunday.",
+      "note": "1★ and 2★ reviews never get an automatic reply. This one waits for you."
+    },
+    "lockTime": "7:42",
+    "lockDate": "Saturday, 14 November"
+  },
+  "lines": [
+    {
+      "say": "Every review you don't answer {g}turns into one of {these}these.",
+      "do": {
+        "g": {
+          "actor": "ghosted",
+          "pose": "sign",
+          "enter": "pop",
+          "x": 0.5,
+          "y": 0.84,
+          "h": 0.62,
+          "portrait": {
+            "x": 0.5,
+            "y": 0.7,
+            "h": 0.7
+          },
+          "sfx": "wobble"
+        },
+        "these": {
+          "actor": "ghosted",
+          "emote": "wiggle"
+        }
+      }
+    },
+    {
+      "voice": "ghosted",
+      "say": "[smug] Seen. Ignored. {mine}Mine.",
+      "do": {
+        "start": {
+          "actor": "ghosted",
+          "emote": "bounce"
+        },
+        "mine": {
+          "ghosts": 5,
+          "sfx": "pop"
+        }
+      }
+    },
+    {
+      "say": "On Google, every customer can see which reviews got a reply, and which {didnt}didn't.",
+      "do": {
+        "start": {
+          "actor": "ghosted",
+          "x": 0.2,
+          "h": 0.4,
+          "portrait": {
+            "x": 0.24,
+            "y": 0.88,
+            "h": 0.36
+          }
+        },
+        "didnt": {
+          "ghosts": 9,
+          "sfx": "pop"
+        }
+      }
+    },
+    {
+      "say": "Meet {r}Reppaxio. Here's how it {works}works.",
+      "do": {
+        "r": [
+          {
+            "actor": "r",
+            "pose": "stride",
+            "enter": "slide-right",
+            "x": 0.84,
+            "y": 0.9,
+            "h": 0.56,
+            "portrait": {
+              "x": 0.76,
+              "y": 0.9,
+              "h": 0.4
+            },
+            "sfx": "pop"
+          },
+          {
+            "actor": "ghosted",
+            "emote": "flinch",
+            "delay": 0.4
+          }
+        ],
+        "works": {
+          "actor": "r",
+          "pose": "point",
+          "emote": "bounce"
+        }
+      }
+    },
+    {
+      "say": "{s}After every visit, Reppaxio sends your customer a {txt}WhatsApp message with your Google review link, from your own business number.",
+      "do": {
+        "s": [
+          {
+            "label": "Step 1 of 3"
+          },
+          {
+            "phone": "visits",
+            "x": 0.55,
+            "portrait": {
+              "x": 0.5
+            }
+          }
+        ],
+        "txt": [
+          {
+            "phone": "notification",
+            "delay": 0.2
+          },
+          {
+            "sfx": "swish",
+            "delay": 0.5
+          }
+        ]
+      }
+    },
+    {
+      "say": "{s}They tap the link and leave their review. {five}No app to install, just WhatsApp.",
+      "do": {
+        "s": [
+          {
+            "label": "Step 2 of 3"
+          },
+          {
+            "phone": "review"
+          },
+          {
+            "sfx": "swish",
+            "delay": 0.3
+          }
+        ],
+        "five": {
+          "actor": "r",
+          "emote": "bounce"
+        }
+      }
+    },
+    {
+      "say": "{s}Reppaxio drafts a reply in your voice. You read it, and {tap}you tap Reply.",
+      "do": {
+        "s": [
+          {
+            "label": "Step 3 of 3"
+          },
+          {
+            "phone": "drafted"
+          }
+        ],
+        "tap": [
+          {
+            "tap": true,
+            "delay": 0.3
+          },
+          {
+            "sfx": "tap",
+            "delay": 0.3
+          }
+        ]
+      }
+    },
+    {
+      "voice": "r",
+      "gap": 0.15,
+      "say": "[excited] Replied!",
+      "do": {
+        "start": [
+          {
+            "phone": "replied"
+          },
+          {
+            "sfx": "chime"
+          },
+          {
+            "actor": "r",
+            "pose": "thumbs-up",
+            "emote": "bounce"
+          },
+          {
+            "actor": "ghosted",
+            "pose": "shock",
+            "emote": "flinch",
+            "delay": 0.15
+          }
+        ]
+      }
+    },
+    {
+      "voice": "ghosted",
+      "gap": 0.05,
+      "say": "[wailing dramatically] Nooooo...",
+      "do": {
+        "start": [
+          {
+            "actor": "ghosted",
+            "exit": "deflate",
+            "delay": 0.1
+          },
+          {
+            "sfx": "deflate",
+            "delay": 0.1
+          },
+          {
+            "ghosts": 0,
+            "delay": 0.2
+          }
+        ]
+      }
+    },
+    {
+      "gap": 0.3,
+      "say": "{low}One and two star reviews never get an automatic reply. Those wait for you.",
+      "do": {
+        "start": [
+          {
+            "actor": "r",
+            "exit": "step-back"
+          }
+        ],
+        "low": [
+          {
+            "phone": "low-star"
+          },
+          {
+            "label": null
+          },
+          {
+            "title": "1★ and 2★ always wait for you",
+            "delay": 0.4
+          }
+        ]
+      }
+    },
+    {
+      "say": "You stay in charge, and {nobody}nobody gets ghosted.",
+      "do": {
+        "nobody": {
+          "sfx": "pop"
+        }
+      }
+    },
+    {
+      "say": "{e}Try Reppaxio free for 30 days.",
+      "do": {
+        "e": [
+          {
+            "phone": "off"
+          },
+          {
+            "title": null
+          },
+          {
+            "end": {
+              "headline": "Nobody gets ghosted.",
+              "sub": "30 days free. Then from ₹2,999 a month. Cancel anytime.",
+              "cta": "Start your free trial",
+              "url": "repaxio.com/in"
+            }
+          },
+          {
+            "actor": "r",
+            "pose": "point",
+            "enter": "slide-right",
+            "x": 0.76,
+            "y": 0.9,
+            "h": 0.66,
+            "portrait": {
+              "x": 0.5,
+              "y": 0.9,
+              "h": 0.5
+            },
+            "delay": 0.15
+          }
+        ],
+        "end": []
+      }
+    },
+    {
+      "voice": "r",
+      "gap": 0.25,
+      "say": "[cheerful] {rk}Reply karo. {gb}Ghost bhagao!",
+      "do": {
+        "rk": {
+          "actor": "r",
+          "pose": "point",
+          "emote": "bounce"
+        },
+        "end": [
+          {
+            "actor": "r",
+            "pose": "thumbs-up",
+            "emote": "bounce",
+            "delay": 0.15
+          },
+          {
+            "sfx": "chime",
+            "delay": 0.15
+          }
+        ]
+      }
+    }
+  ],
+  "musicPrompt": "Bright, upbeat modern Indian pop instrumental for a product explainer, 120 BPM: tabla and dholak groove, plucked santoor hook, flute accents, handclaps, light synth bass, warm and confident, steady energy throughout, a short comic-mischief moment near the start, then festive and optimistic, ending on a clean happy hit.",
+  "musicVolume": 0.2,
+  "voices": {
+    "narrator": "narrator-in"
+  }
+}

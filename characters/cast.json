@@ -1,0 +1,121 @@
+{
+  "voices": {
+    "narrator": {
+      "id": "dfeOmy6Uay63tNhyO99j",
+      "model": "eleven_multilingual_v2",
+      "settings": {
+        "stability": 0.45,
+        "similarity_boost": 0.75,
+        "style": 0.3,
+        "use_speaker_boost": true,
+        "speed": 1.15
+      }
+    },
+    "narrator-in": {
+      "id": "0ZOhGcBopt9S6GBK8tnj",
+      "model": "eleven_multilingual_v2",
+      "settings": {
+        "stability": 0.45,
+        "similarity_boost": 0.75,
+        "style": 0.3,
+        "use_speaker_boost": true,
+        "speed": 1.0
+      }
+    },
+    "r": {
+      "id": "fBD19tfE58bkETeiwUoC",
+      "model": "eleven_v3",
+      "settings": {
+        "stability": 0.5
+      }
+    },
+    "ghosted": {
+      "id": "orASQhpwBqekbsFnmI9m",
+      "model": "eleven_v3",
+      "settings": {
+        "stability": 0.5
+      }
+    },
+    "maya-us": {
+      "id": "KR1TkIhkSykEjI4B0DtH",
+      "model": "eleven_v3",
+      "settings": {
+        "stability": 0.5
+      }
+    },
+    "maya-in": {
+      "id": "aAzJB4KWAzCZrJSxdt5x",
+      "model": "eleven_v3",
+      "settings": {
+        "stability": 0.5
+      }
+    }
+  },
+  "captionFixups": [
+    [
+      "Reppaxio",
+      "Repaxio"
+    ]
+  ],
+  "launched": [
+    "r",
+    "ghosted",
+    "mimo",
+    "maya-us",
+    "maya-in"
+  ],
+  "actors": {
+    "r": {
+      "name": "Repaxio (the R)",
+      "h": 0.5,
+      "idle": "bob",
+      "poses": {
+        "thumbs-up": "characters/r/thumbs-up.png",
+        "point": "characters/r/point.png",
+        "stride": "characters/r/stride.png"
+      }
+    },
+    "ghosted": {
+      "name": "Ghosted",
+      "h": 0.38,
+      "idle": "float",
+      "poses": {
+        "sign": "characters/ghosted/sign.png",
+        "shock": "characters/ghosted/shock.png"
+      }
+    },
+    "mimo": {
+      "name": "Mimo the Mime (the owner)",
+      "h": 0.5,
+      "idle": "bob",
+      "poses": {
+        "busy-cafe": "characters/mimo/busy-cafe.png",
+        "busy-shop": "characters/mimo/busy-shop.png",
+        "frozen": "characters/mimo/frozen.png",
+        "wall": "characters/mimo/wall.png",
+        "tap": "characters/mimo/tap.png",
+        "proud": "characters/mimo/proud.png"
+      }
+    },
+    "maya-us": {
+      "name": "Maya (US)",
+      "h": 0.48,
+      "idle": "bob",
+      "poses": {
+        "phone": "characters/maya-us/phone.png",
+        "sulk": "characters/maya-us/sulk.png",
+        "wave": "characters/maya-us/wave.png"
+      }
+    },
+    "maya-in": {
+      "name": "Maya (IN)",
+      "h": 0.48,
+      "idle": "bob",
+      "poses": {
+        "phone": "characters/maya-in/phone.png",
+        "sulk": "characters/maya-in/sulk.png",
+        "wave": "characters/maya-in/wave.png"
+      }
+    }
+  }
+}

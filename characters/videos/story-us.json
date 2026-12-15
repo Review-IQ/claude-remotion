@@ -1,0 +1,544 @@
+{
+  "slug": "story-us",
+  "title": "Mimo's café (US story)",
+  "formats": [
+    "landscape"
+  ],
+  "captions": true,
+  "tail": 1.8,
+  "voices": {},
+  "musicPrompt": "Warm, playful, upbeat acoustic-pop instrumental for an animated short about a café owner, 122 BPM: ukulele and acoustic guitar strums, pizzicato strings, glockenspiel melody, handclaps, light kick and shaker. Starts sunny and bouncy, a short comic-mischief dip in the middle (staccato bassoon and pizzicato), then a bright triumphant lift with a big happy ending.",
+  "musicVolume": 0.24,
+  "story": {
+    "channel": "sms",
+    "business": "Corner Cup Café",
+    "businessInitials": "CC",
+    "category": "Café",
+    "rating": "4.8",
+    "reviewCount": "126",
+    "customer": "Maya T.",
+    "customerShort": "Maya",
+    "visits": [
+      {
+        "name": "Maya T.",
+        "status": "Request sent"
+      },
+      {
+        "name": "Sam K.",
+        "status": "Request sent"
+      },
+      {
+        "name": "Priya N.",
+        "status": "Sends at 6:00 PM"
+      }
+    ],
+    "request": "Hi Maya, thanks for coming in today! Would you leave us a quick Google review?",
+    "reviewLink": "g.page/r/corner-cup-cafe/review",
+    "review": "Best flat white in the neighborhood. Friendly staff, and they remembered my name!",
+    "draftReply": "Thank you, Maya! We're so glad you loved the flat white. See you next time.",
+    "lowStar": {
+      "customer": "",
+      "review": "",
+      "note": ""
+    },
+    "lockTime": "6:12",
+    "lockDate": "Thursday, May 14"
+  },
+  "lines": [
+    {
+      "wait": 0.5,
+      "gap": 0,
+      "do": {
+        "start": [
+          {
+            "scene": "characters/scenes/us-cafe-day.jpg",
+            "sceneY": 0.62
+          },
+          {
+            "cam": {
+              "zoom": 1.18,
+              "x": 0.6,
+              "y": 0.6,
+              "dur": 0.01
+            }
+          },
+          {
+            "cam": {
+              "zoom": 1.0,
+              "x": 0.5,
+              "y": 0.5,
+              "dur": 4.5
+            },
+            "delay": 0.05
+          },
+          {
+            "actor": "mimo",
+            "pose": "busy-cafe",
+            "enter": "slide-left",
+            "x": 0.63,
+            "y": 0.97,
+            "h": 0.6,
+            "sfx": "swish",
+            "delay": 0.2
+          }
+        ]
+      }
+    },
+    {
+      "voice": "narrator",
+      "say": "Meet {m}Mimo. He runs Corner Cup Café, and he {loves}loves his customers.",
+      "do": {
+        "m": {
+          "actor": "mimo",
+          "emote": "bounce"
+        },
+        "loves": {
+          "actor": "mimo",
+          "emote": "wiggle"
+        }
+      }
+    },
+    {
+      "voice": "narrator",
+      "say": "This is {maya}Maya, one of his regulars. After her visit, she {post}leaves him a five-star review.",
+      "do": {
+        "maya": [
+          {
+            "actor": "maya-us",
+            "pose": "phone",
+            "enter": "slide-left",
+            "x": 0.2,
+            "y": 0.98,
+            "h": 0.6
+          },
+          {
+            "cam": {
+              "zoom": 1.22,
+              "x": 0.3,
+              "y": 0.62,
+              "dur": 1.4
+            }
+          }
+        ],
+        "post": [
+          {
+            "sfx": "swish"
+          },
+          {
+            "actor": "maya-us",
+            "emote": "bounce"
+          }
+        ]
+      }
+    },
+    {
+      "voice": "narrator",
+      "say": "But Mimo is busy. And when he finally sits down to reply, {f}he freezes. {w}He can't find the words.",
+      "do": {
+        "start": {
+          "cam": {
+            "zoom": 1.25,
+            "x": 0.62,
+            "y": 0.6,
+            "dur": 1.2
+          }
+        },
+        "f": [
+          {
+            "actor": "mimo",
+            "pose": "frozen",
+            "emote": "flinch"
+          }
+        ],
+        "w": [
+          {
+            "actor": "mimo",
+            "pose": "wall",
+            "emote": "wiggle"
+          },
+          {
+            "sfx": "tap"
+          }
+        ]
+      }
+    },
+    {
+      "voice": "ghosted",
+      "gap": 0.15,
+      "say": "[smug] Seen. Ignored. {mine}Mine.",
+      "do": {
+        "start": [
+          {
+            "cam": {
+              "zoom": 1.0,
+              "x": 0.5,
+              "y": 0.5,
+              "dur": 0.9
+            }
+          },
+          {
+            "actor": "ghosted",
+            "pose": "sign",
+            "enter": "pop",
+            "x": 0.42,
+            "y": 0.62,
+            "h": 0.36,
+            "sfx": "wobble"
+          }
+        ],
+        "mine": [
+          {
+            "ghosts": 2,
+            "sfx": "pop"
+          },
+          {
+            "actor": "ghosted",
+            "emote": "wiggle"
+          }
+        ]
+      }
+    },
+    {
+      "voice": "narrator",
+      "say": "Days go by, and the {g}ghosts pile up.",
+      "do": {
+        "g": [
+          {
+            "ghosts": 7,
+            "sfx": "pop"
+          },
+          {
+            "actor": "ghosted",
+            "emote": "bounce",
+            "delay": 0.4
+          }
+        ]
+      }
+    },
+    {
+      "voice": "maya-us",
+      "say": "[hopeful] Hello? Anyone there?",
+      "do": {
+        "start": [
+          {
+            "cam": {
+              "zoom": 1.2,
+              "x": 0.25,
+              "y": 0.62,
+              "dur": 0.8
+            }
+          },
+          {
+            "actor": "maya-us",
+            "pose": "phone"
+          }
+        ]
+      }
+    },
+    {
+      "voice": "maya-us",
+      "gap": 0.35,
+      "say": "[sulking] Fine. Next time, somewhere else.",
+      "do": {
+        "start": [
+          {
+            "actor": "maya-us",
+            "pose": "sulk",
+            "emote": "flinch"
+          }
+        ],
+        "end": [
+          {
+            "actor": "maya-us",
+            "exit": "slide-left",
+            "delay": 0.2
+          },
+          {
+            "cam": {
+              "zoom": 1.0,
+              "x": 0.5,
+              "y": 0.5,
+              "dur": 1.0
+            },
+            "delay": 0.2
+          }
+        ]
+      }
+    },
+    {
+      "voice": "narrator",
+      "gap": 0.5,
+      "say": "Then {r}Reppaxio steps in.",
+      "do": {
+        "r": [
+          {
+            "actor": "r",
+            "pose": "stride",
+            "enter": "slide-right",
+            "x": 0.86,
+            "y": 0.98,
+            "h": 0.52,
+            "sfx": "pop"
+          },
+          {
+            "actor": "ghosted",
+            "emote": "flinch",
+            "delay": 0.4
+          },
+          {
+            "actor": "r",
+            "pose": "point",
+            "x": 0.82,
+            "delay": 0.9
+          },
+          {
+            "actor": "mimo",
+            "pose": "frozen",
+            "emote": "bounce",
+            "delay": 1.1
+          }
+        ]
+      }
+    },
+    {
+      "voice": "narrator",
+      "say": "{s}After every visit, Reppaxio texts your customer your Google review link, {txt}from a local number registered to your business.",
+      "do": {
+        "s": [
+          {
+            "cam": {
+              "zoom": 1.35,
+              "x": 0.63,
+              "y": 0.62,
+              "dur": 0.8
+            }
+          },
+          {
+            "label": "Step 1 of 3"
+          },
+          {
+            "phone": "visits",
+            "x": 0.5,
+            "delay": 0.3
+          }
+        ],
+        "txt": [
+          {
+            "phone": "notification",
+            "delay": 0.2
+          },
+          {
+            "sfx": "swish",
+            "delay": 0.5
+          }
+        ]
+      }
+    },
+    {
+      "voice": "narrator",
+      "say": "{s}The review lands, and a reply is {d}drafted in Mimo's voice.",
+      "do": {
+        "s": [
+          {
+            "label": "Step 2 of 3"
+          },
+          {
+            "phone": "review"
+          },
+          {
+            "sfx": "swish",
+            "delay": 0.3
+          }
+        ],
+        "d": {
+          "phone": "drafted"
+        }
+      }
+    },
+    {
+      "voice": "narrator",
+      "say": "{s}Mimo reads it, and {tap}taps Reply.",
+      "do": {
+        "s": [
+          {
+            "label": "Step 3 of 3"
+          },
+          {
+            "actor": "mimo",
+            "pose": "tap"
+          }
+        ],
+        "tap": [
+          {
+            "tap": true,
+            "delay": 0.25
+          },
+          {
+            "sfx": "tap",
+            "delay": 0.25
+          }
+        ]
+      }
+    },
+    {
+      "voice": "r",
+      "gap": 0.1,
+      "say": "[excited] Replied!",
+      "do": {
+        "start": [
+          {
+            "phone": "replied"
+          },
+          {
+            "sfx": "chime"
+          },
+          {
+            "label": null
+          },
+          {
+            "actor": "r",
+            "pose": "thumbs-up",
+            "emote": "bounce"
+          }
+        ]
+      }
+    },
+    {
+      "wait": 0.5,
+      "gap": 0.4,
+      "do": {
+        "start": [
+          {
+            "phone": "off"
+          },
+          {
+            "cam": {
+              "zoom": 1.0,
+              "x": 0.5,
+              "y": 0.5,
+              "dur": 0.7
+            }
+          },
+          {
+            "actor": "ghosted",
+            "pose": "shock",
+            "emote": "flinch",
+            "delay": 0.2
+          },
+          {
+            "actor": "mimo",
+            "pose": "proud",
+            "emote": "bounce",
+            "delay": 0.2
+          }
+        ]
+      }
+    },
+    {
+      "voice": "ghosted",
+      "gap": 0,
+      "say": "[wailing dramatically] Nooooo...",
+      "do": {
+        "start": [
+          {
+            "actor": "ghosted",
+            "exit": "deflate",
+            "delay": 0.05
+          },
+          {
+            "sfx": "deflate",
+            "delay": 0.05
+          },
+          {
+            "ghosts": 0,
+            "delay": 0.15
+          }
+        ]
+      }
+    },
+    {
+      "voice": "narrator",
+      "gap": 0.3,
+      "say": "And Maya? {b}She's back. With a friend.",
+      "do": {
+        "b": [
+          {
+            "actor": "maya-us",
+            "pose": "wave",
+            "enter": "slide-left",
+            "x": 0.2,
+            "y": 0.98,
+            "h": 0.6,
+            "sfx": "swish"
+          },
+          {
+            "actor": "mimo",
+            "emote": "spin",
+            "delay": 0.4
+          },
+          {
+            "actor": "r",
+            "exit": "step-back",
+            "delay": 0.9
+          }
+        ]
+      }
+    },
+    {
+      "voice": "narrator",
+      "gap": 0.3,
+      "say": "{n}Nobody gets ghosted. {e}Try Reppaxio free for 30 days.",
+      "do": {
+        "n": [
+          {
+            "actor": "maya-us",
+            "exit": "slide-left"
+          },
+          {
+            "actor": "mimo",
+            "exit": "slide-right",
+            "delay": 0.15
+          }
+        ],
+        "e": [
+          {
+            "scene": null
+          },
+          {
+            "end": {
+              "headline": "Nobody gets ghosted.",
+              "sub": "30 days free. Then from $79 a month. Cancel anytime.",
+              "cta": "Start your free trial",
+              "url": "repaxio.com/us"
+            }
+          },
+          {
+            "actor": "r",
+            "pose": "point",
+            "enter": "slide-right",
+            "x": 0.76,
+            "y": 0.9,
+            "h": 0.66,
+            "delay": 0.1
+          }
+        ]
+      }
+    },
+    {
+      "wait": 0.5,
+      "gap": 0.2,
+      "do": {
+        "start": [
+          {
+            "actor": "r",
+            "pose": "thumbs-up",
+            "emote": "bounce"
+          },
+          {
+            "sfx": "chime"
+          }
+        ]
+      }
+    }
+  ]
+}

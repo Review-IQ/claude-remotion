@@ -1,0 +1,60 @@
+{
+ "us-narrator": [
+  {
+   "name": "Kristen - Natural, Upbeat and Focused",
+   "voice_id": "dfeOmy6Uay63tNhyO99j",
+   "preview": "https://storage.googleapis.com/eleven-public-prod/database/user/1FPzQokrdIVPAmrepgllCIIW0Xv2/voices/dfeOmy6Uay63tNhyO99j/Jr7HF8izYHjQoDHkOYtD.mp3"
+  },
+  {
+   "name": "Christina - Energetic Commercial American Female Voice",
+   "voice_id": "BuaKXS4Sv1Mccaw3flfU",
+   "preview": "https://api.us.elevenlabs.io/v1/voices/BuaKXS4Sv1Mccaw3flfU/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ1c2VyX2lkIjoibEhFQm9LUERSRGdVVkx3MEpLNTN0dHdJa3lYMiIsImZpbGVuYW1lIjoidHFUMUFMNG1HUDJLOGU5MWwwaTgubXAzIiwidGltZXN0YW1wIjoxNzk1ODA2MDAwMDAwMDAwfQ%3D%3D"
+  },
+  {
+   "name": "Bridgit - Bright, Friendly and Youthful",
+   "voice_id": "KR1TkIhkSykEjI4B0DtH",
+   "preview": "https://api.us.elevenlabs.io/v1/voices/KR1TkIhkSykEjI4B0DtH/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ1c2VyX2lkIjoiRkpxR1VwaHdTS1V4NktHZzNXZGJwZ2NTVW1xMiIsImZpbGVuYW1lIjoiNGY2ODg2MzYtMDRhYi00ZWU0LThiMmQtNDRiMWU5NTBjYmRhLm1wMyIsInRpbWVzdGFtcCI6MTc5NTgwNjAwMDAwMDAwMH0%3D"
+  }
+ ],
+ "in-narrator": [
+  {
+   "name": "Ayesha - Energetic and Charismatic",
+   "voice_id": "0ZOhGcBopt9S6GBK8tnj",
+   "preview": "https://storage.googleapis.com/eleven-public-prod/database/workspace/514d94e9241c48e8b7905375729c436f/voices/0ZOhGcBopt9S6GBK8tnj/NF8Ju21VVqePlNfbIRgg.mp3"
+  },
+  {
+   "name": "Riya Rao - Confident and Clear",
+   "voice_id": "vYENaCJHl4vFKNDYPr8y",
+   "preview": "https://storage.googleapis.com/eleven-public-prod/database/workspace/514d94e9241c48e8b7905375729c436f/voices/vYENaCJHl4vFKNDYPr8y/8YznKqdHYgEEVWKJexOU.mp3"
+  },
+  {
+   "name": "Tarini - Expressive and Cheerful",
+   "voice_id": "aAzJB4KWAzCZrJSxdt5x",
+   "preview": "https://storage.googleapis.com/eleven-public-prod/database/workspace/514d94e9241c48e8b7905375729c436f/voices/aAzJB4KWAzCZrJSxdt5x/YrY4xX4JOJ9BZLwhsapw.mp3"
+  },
+  {
+   "name": "Raj - Indian English Ads & Social",
+   "voice_id": "FwuKjlVpi0N3exead7ji",
+   "preview": "https://storage.googleapis.com/eleven-public-prod/database/workspace/c8f10e850ca240fd872f9434bb68b931/voices/FwuKjlVpi0N3exead7ji/kxxqB3GjFS8uQR0yp4Qg.mp3"
+  }
+ ],
+ "r": [
+  {
+   "name": "Little Dude II - Cartoon Character",
+   "voice_id": "fBD19tfE58bkETeiwUoC",
+   "preview": "https://storage.googleapis.com/eleven-public-prod/database/workspace/8f4e1ecd4b3740d1825d6efd97d39972/voices/fBD19tfE58bkETeiwUoC/yvNx9TNrpwXAv13uBKDp.mp3"
+  },
+  {
+   "name": "Jett - Gritty and Spunky Young Hero",
+   "voice_id": "6IwYbsNENZgAB1dtBZDp",
+   "preview": "https://storage.googleapis.com/eleven-public-prod/database/user/6clvUi8d9vVBrcjHtTwgbRCin3w2/voices/6IwYbsNENZgAB1dtBZDp/9d3c0309-7aab-4fb5-bcdc-d7c96ae15575.mp3"
+  }
+ ],
+ "ghosted": [
+  {
+   "name": "Nib - Mischievous Goblin",
+   "voice_id": "orASQhpwBqekbsFnmI9m",
+   "preview": "https://storage.googleapis.com/eleven-public-prod/database/workspace/627a69a2422f4541ab9c0761937f8039/voices/orASQhpwBqekbsFnmI9m/Rxu86HewTMrbRiR3Whez.mp3"
+  }
+ ]
+}
