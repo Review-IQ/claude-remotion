@@ -1,0 +1,581 @@
+{
+  "guide": "automations",
+  "feature": "Automations",
+  "footnote": "Repaxio's team turns Automations on for your business. It comes with the Growth, Professional and Enterprise plans. Questions? Your Repaxio account manager can help.",
+  "captionFixups": [["Reppaxio", "Repaxio"]],
+  "regions": {
+    "automations-list": {
+      "list": { "t": ["NAME", "Win-back 45 days"], "x": [26, 1072], "grow": [0, 0, 0, 16] },
+      "plan": { "t": "3 of 15 live automations", "card": true }
+    },
+    "xb-builder": {
+      "canvas": { "t": ["Customer goes quiet", "Came back", "Free add-on", "Which offer?"], "card": true, "grow": [6, 46, 6, 6] }
+    },
+    "xr-overview": {
+      "kpis": { "t": ["Started", "Didn't start"], "card": true },
+      "filters": [26, 191, 410, 38],
+      "why": { "t": "Why customers didn't start", "card": true },
+      "held": { "t": "Messages held or skipped", "card": true }
+    },
+    "ai-front-desk": {
+      "tabs": { "t": ["Overview", "Analytics"], "grow": [8, 6, 8, 6] },
+      "modes": { "t": ["Off", "After hours only"], "card": true },
+      "langs": { "t": ["English", "Malayalam"], "grow": 6 }
+    },
+    "bookings-calendar": {
+      "week": { "t": ["MON", "SUN"], "card": true },
+      "days": { "t": ["MON", "WED"], "card": true }
+    },
+    "entry-points": {
+      "table": { "t": ["ENTRY POINT", "REVENUE"], "card": true }
+    }
+  },
+  "videos": [
+    {
+      "slug": "01-overview",
+      "title": "Automations at a glance",
+      "subtitle": "What it does, and where to find it",
+      "scenes": [
+        { "title": true, "say": "Here's a quick tour of Automations in Reppaxio." },
+        {
+          "screen": "automations-list",
+          "label": "Engagement → Automations",
+          "say": "Automations sends the right message to each customer at the right moment, without anyone on your team pressing send. You'll find it under Engagement, then Automations. {1} The tabs along the top take you to your automations, Forms, AI Front Desk, templates, entry points and impact. {list} Each automation shows whether it's live, what starts it, and where it runs."
+        },
+        {
+          "screen": "xb-builder",
+          "label": "The builder",
+          "say": "Every automation reads like one sentence: when something happens, do these steps. {canvas} This one brings back customers who haven't visited for a while. {3} Click any step to change it, {8} and checks run as you edit, so you always know when it's ready to publish."
+        },
+        {
+          "screen": "xr-overview",
+          "label": "Results",
+          "say": "Each automation has its own results. {kpis} You see how many customers started, how many reached the goal, and how many were handed to your team."
+        },
+        {
+          "screen": "ai-front-desk",
+          "label": "AI Front Desk",
+          "say": "{full} AI Front Desk answers customer messages from your own information. {modes} You choose how much it does on its own."
+        },
+        {
+          "screen": "bookings-calendar",
+          "label": "Bookings",
+          "say": "{days nobox} Bookings gives every branch an online booking page, and your team sees each booking here."
+        },
+        {
+          "screen": "entry-points",
+          "label": "Entry points",
+          "say": "{table} And entry points, like QR posters and chat links, start conversations and show you what each one brings in."
+        },
+        {
+          "outro": true,
+          "heading": "Automations, at a glance",
+          "next": "Your first automation",
+          "say": "Reppaxio's team turns Automations on for your business, and it comes with the Growth, Professional and Enterprise plans. Next, let's set up your first automation."
+        }
+      ]
+    },
+    {
+      "slug": "02-first-automation",
+      "title": "Your first automation",
+      "subtitle": "From a template to live, in seven steps",
+      "scenes": [
+        { "title": true, "backdrop": "xw-1-locations", "say": "Let's set up your first automation, from a ready-made template." },
+        {
+          "screen": "xt-templates",
+          "label": "Automations → Templates",
+          "regions": {
+            "card": { "t": "Appointment reminders", "card": true },
+            "use": { "t": "Use template" }
+          },
+          "say": "Open the Templates tab. {1 click} Pick a goal, such as fill appointments. {card} Then choose a template. We'll use Appointment reminders, which reminds customers before their appointment. {use click} Select Use template to start."
+        },
+        {
+          "screen": "xw-1-locations",
+          "label": "Step 1 of 7 · Locations",
+          "regions": { "progress": { "t": ["Locations", "Publish"], "grow": [6, 14, 6, 6] } },
+          "say": "The setup wizard has seven steps, and your progress is saved as you go. {progress} First, choose where it runs. {1} All locations includes branches you add later. {2} Or choose locations, and it runs only where you tick. {4 click} Then select Continue."
+        },
+        {
+          "screen": "xw-2-details",
+          "label": "Step 2 of 7 · Details",
+          "say": "Step two asks for a few details, with sensible defaults already filled in. {1} For reminders, you can add your booking page, so customers can reschedule. {2 click} Continue."
+        },
+        {
+          "screen": "xw-3-handoff",
+          "label": "Step 3 of 7 · Handoff",
+          "say": "Step three shows who hears about hand-offs at each branch, and anything that's missing. {1} With no manager set, hand-offs go to your Owners and Admins. {2} Edit location opens that branch's settings, so you can fix it. {3} Next, Reppaxio creates the automation as a draft. Nothing reaches customers until you publish. {4 click} Select Create and review."
+        },
+        {
+          "screen": "xw-4-messages",
+          "label": "Step 4 of 7 · Messages",
+          "regions": { "msgs": { "t": ["Welcome", "Hi Priya! (Appointment reminders)"], "grow": [34, 8, 8, 8] } },
+          "say": "{msgs} Step four shows every message your customers will get, with sample details, like a first name, filled in. {1} To change a message, edit it in the builder. {2 click} Then continue."
+        },
+        {
+          "screen": "xw-5-approval",
+          "label": "Step 5 of 7 · Meta approval",
+          "regions": { "tpl": { "t": "Reminder", "card": true } },
+          "say": "In India, Meta approves WhatsApp templates before they can be sent. {tpl} Reppaxio writes them and submits them for you. Here's the template, {3} and its status: waiting for Meta, which usually takes minutes. {4} Check status asks Meta again, but you don't have to wait on this page. In the US, texts need no approval, so there's nothing to wait for."
+        },
+        {
+          "screen": "xw-6-test",
+          "label": "Step 6 of 7 · Test",
+          "say": "Step six lets you try it, exactly as a customer would. Tests use the draft, and they're never counted in your results. {1} Scan the QR code with your phone, {2} or copy the test link. {3+4} You can also send a test to a phone number. {5 click} Testing is optional, so continue when you're ready."
+        },
+        {
+          "screen": "xw-7-publish",
+          "label": "Step 7 of 7 · Publish",
+          "regions": { "locs": { "t": ["LOCATIONS · 2 OF 3 READY", "Mall Road"], "x": [48, 830], "grow": [6, 6, 6, 40] } },
+          "say": "Last come the final checks. {1} Everything looks good here. {locs} Each branch shows whether it's ready. A branch that isn't ready starts on its own, once it is. {3} You also see the estimated Meta cost per customer, which you pay to Meta directly. {4 click} If templates are still waiting for Meta, select Publish automatically when approved, and it goes live by itself. {5} Or publish now, and the steps that need a template start once Meta approves it."
+        },
+        {
+          "outro": true,
+          "heading": "Your first automation is set up",
+          "next": "The Automations list",
+          "say": "That's your first automation. Next, we'll look at the Automations list, and other ways to start one."
+        }
+      ]
+    },
+    {
+      "slug": "03-automations-list",
+      "title": "The Automations list",
+      "subtitle": "Find, organise and start automations",
+      "scenes": [
+        { "title": true, "say": "This video covers the Automations list, and the ways to start a new automation." },
+        {
+          "screen": "automations-list",
+          "label": "The Automations list",
+          "say": "{2} New automation starts one from a blank canvas. {3} Describe lets AI draft one from your own words. {4} Browse templates opens the gallery of ready-made automations. {5} And Import adds an automation from a file someone exported. {plan} The bar below shows how many live automations your plan allows. {7} Folders group your automations, and the filters beside them find one by status, channel, location or folder. {8} A draft you left in the setup wizard shows Resume setup, so you can carry on where you stopped."
+        },
+        {
+          "screen": "row-menu",
+          "label": "The row menu",
+          "say": "{1 click} Each automation has a menu. {2} From here you can open it, see its results, move it to a folder, rename it, enrol customers, duplicate, export, pause or archive it."
+        },
+        {
+          "screen": "new-automation",
+          "label": "New automation",
+          "regions": { "triggers": { "t": ["Customer sends a message", "Missed call"], "card": true } },
+          "say": "When you select New automation, {1} you can describe it, and let AI build the draft. {2} Or start from a blank canvas: give it a name, {triggers} and choose what starts it. For example, a customer sending a message, a visit, a date, or a customer going quiet. {5 click} Then select Create and open. You can change what starts it later, in the builder."
+        },
+        {
+          "screen": "describe-with-ai",
+          "label": "Describe with AI",
+          "regions": { "goals": { "t": ["Get more reviews", "Online orders"], "grow": 6 } },
+          "say": "{goals} With Describe, pick a goal, {2} and say what should happen, in plain words: who it's for, when it starts, what to say, and when to bring in your team. {3} Check the industry and channel, {4} choose the locations, {5 click} and select Create draft. It's created as a draft, so nothing is sent until you publish."
+        },
+        {
+          "screen": "sending-limits",
+          "label": "Sending limits",
+          "say": "{1+2} Sending limits cap how many promotional messages one customer gets from automations and campaigns together, per day and per week. Reminders, replies and confirmations never count. {3 click} Select Save."
+        },
+        {
+          "screen": "folders",
+          "label": "Folders",
+          "say": "{1+2} To add a folder, type a name, and select Add. {3+4} You can rename or delete a folder here, too."
+        },
+        {
+          "outro": true,
+          "heading": "That's the Automations list",
+          "next": "The builder",
+          "say": "Next, let's open an automation in the builder."
+        }
+      ]
+    },
+    {
+      "slug": "04-builder",
+      "title": "The builder",
+      "subtitle": "Steps, settings, branches and versions",
+      "scenes": [
+        { "title": true, "backdrop": "xb-builder", "say": "Let's open an automation in the builder. This one brings back customers who haven't visited for a while." },
+        {
+          "screen": "xb-builder",
+          "label": "The builder",
+          "say": "Every automation reads as one sentence: when something happens, do these steps. Changes save as you go, and nothing reaches customers until you publish. {1} On the left are the steps. Search, then drag a step onto the canvas, or click to add it. {canvas} In the middle is the journey. This one splits customers between two offers, then waits for a visit. {2 click} Click a step to change it. {3} Its settings open on the right, like its name and its message. {7} You can also ask AI to change the automation in plain words, and review what it proposes. {8} Checks run as you edit. Here, it's ready to publish, with no problems found. {4} And the toolbar has the settings for the whole automation."
+        },
+        {
+          "screen": "xb-settings",
+          "label": "Automation settings",
+          "regions": {
+            "channels": { "t": ["CHANNELS", "Email"], "grow": 8 },
+            "where": { "t": ["WHERE IT RUNS", "Only the locations you tick."], "x": [64, 600], "grow": 8 },
+            "who": { "t": ["WHO CAN START IT", "It also won"], "x": [64, 600], "grow": 8 }
+          },
+          "say": "{channels} Settings shows the channels available in your country: WhatsApp and email in India, or texts and email in the US. {where} Where it runs chooses all locations, location groups, or chosen locations. {who} And who can start it sets how often one customer can go through it."
+        },
+        {
+          "screen": "xb-locations",
+          "label": "Locations",
+          "regions": {
+            "where": { "t": ["WHERE IT RUNS", "Malleshwaram"], "x": [14, 970], "grow": [0, 6, 0, 10] },
+            "diff": { "t": ["DIFFERENT SETTINGS PER LOCATION", "Wait for a visit"], "x": [14, 970], "grow": 6 }
+          },
+          "say": "The Locations panel is for your branches. {where} You can turn the automation off at one branch, without changing anything else. {diff} And on the Growth plan and up, you can give some branches different settings, like a different message, without copying the automation."
+        },
+        {
+          "screen": "xb-versions",
+          "label": "Versions",
+          "regions": {
+            "v1": { "t": "Version 1", "card": true },
+            "compare": { "t": "Compare with draft", "grow": 4 },
+            "restore": { "t": "Restore", "grow": 4 }
+          },
+          "say": "{v1} Versions lists each published version, with who published it. {compare click} Compare with draft shows what was added, changed or removed. {restore} And Restore brings back an earlier version as your draft."
+        },
+        {
+          "outro": true,
+          "heading": "That's the builder",
+          "next": "Preview, test and publish",
+          "say": "Next, we'll preview, test and publish your changes."
+        }
+      ]
+    },
+    {
+      "slug": "05-preview-test-publish",
+      "title": "Preview, test and publish",
+      "subtitle": "And how to enrol customers by hand",
+      "scenes": [
+        { "title": true, "backdrop": "xb-publish", "say": "Before your changes go live, you can preview them, test them, and then publish." },
+        {
+          "screen": "xb-preview",
+          "label": "Preview",
+          "regions": {
+            "who": { "t": ["Made-up customer", "Real customer"], "grow": 8 },
+            "run": { "t": "Run again", "grow": 6 },
+            "steps": { "t": "Which offer?", "card": true }
+          },
+          "say": "Preview shows what would happen for one customer. {who} Use a made-up customer, and type their details, or pick a real customer. {run click} Select Run again after changing details. {steps} Each step shows what would happen, like which offer they'd get."
+        },
+        {
+          "screen": "xb-test",
+          "label": "Test",
+          "regions": {
+            "send": { "t": "Send test", "grow": 6 },
+            "qr": { "t": "Show test QR code", "grow": 6 },
+            "runs": { "t": ["RECENT TEST RUNS", "Started 1 h ago · 5 steps"], "x": [20, 610], "grow": 8 }
+          },
+          "say": "A test sends your current draft for real. Waits are shortened to ten seconds, and tests are never counted in your results. {send click} Send a test to a saved number, {qr} or show a test QR code, and try it exactly like a customer would. {runs} Recent test runs are listed below."
+        },
+        {
+          "screen": "xb-publish",
+          "label": "Publish",
+          "regions": {
+            "checks": { "t": ["CHECKS", "Everything looks good."], "grow": 6 },
+            "note": { "t": "Add a note for your team (optional), e.g. “Shorter wait after the visit”", "grow": [6, 6, 6, 30] },
+            "plain": { "t": "IN PLAIN WORDS", "card": true },
+            "locs": { "t": ["Locations that aren’t ready yet wait", "Mall Road"], "x": [64, 696], "grow": [6, 24, 6, 24] },
+            "pub": { "t": "Publish to 2 locations", "grow": 6 }
+          },
+          "say": "When you're happy, select Publish changes. {checks} Checks show anything that must be fixed first. {note} Add a note for your team, if you like. {plain} In plain words sums up what it does, and lists anything worth checking. {locs} Branches that aren't ready yet wait, and start on their own once they are. {pub click} Then select Publish. Customers already partway through finish on the version they started."
+        },
+        {
+          "screen": "xb-enrol",
+          "label": "Enrol customers",
+          "regions": {
+            "search": { "t": "Search customers by name or phone…", "grow": 10 },
+            "tick": { "t": "Manoj Bhat", "card": true },
+            "enrol": { "t": "Enrol 1 customer", "grow": 6 }
+          },
+          "say": "To start an automation by hand for chosen customers, use Enrol. {search} Search by name or phone, {tick} tick the customers, and select {enrol click} Enrol. Each customer still has to pass the automation's entry, consent and location checks."
+        },
+        {
+          "outro": true,
+          "heading": "Ready to go live",
+          "next": "Results, Health and Impact",
+          "say": "Next, let's see how your automations are doing."
+        }
+      ]
+    },
+    {
+      "slug": "06-results",
+      "title": "Results, Health and Impact",
+      "subtitle": "See what each automation does for you",
+      "scenes": [
+        { "title": true, "backdrop": "xr-overview", "say": "Every automation has its own results. Here's how to read them." },
+        {
+          "screen": "xr-overview",
+          "label": "Results",
+          "say": "Open Results from the list, or from the builder. Tests are never counted. {filters} Choose the dates and locations. {kpis} The headline numbers show how many customers started, reached the goal, finished, or were handed to your team. {why} Why customers didn't start explains the gaps, such as having no permission to message them. {held} And messages held or skipped shows quiet hours and limits at work."
+        },
+        {
+          "screen": "xr-steps",
+          "label": "Step by step",
+          "regions": {
+            "funnel": { "t": "Step by step", "card": true },
+            "ab": { "t": "A/B results", "card": true },
+            "lift": { "t": "Lift", "card": true }
+          },
+          "say": "{funnel} Step by step shows how many customers reached each step, carried on, or dropped off. {ab} This automation tests two offers, so you can compare them, with the chance that each one is best. {lift} And lift compares customers who got the automation with a held-back group who got nothing, so you see the real difference it makes."
+        },
+        {
+          "screen": "xr-cost",
+          "label": "Cost and AI Coach",
+          "regions": {
+            "cost": { "t": "Cost", "card": true },
+            "coach": { "t": "AI Coach", "card": true },
+            "apply": { "t": "Apply", "nth": 1, "grow": 4 }
+          },
+          "say": "{cost} Cost shows the estimated Meta charges for the period, which you pay to Meta directly. {coach} AI Coach suggests up to three changes, based on how customers actually went through it. {apply click} Apply opens the builder, with the change ready for you to review."
+        },
+        {
+          "screen": "xr-runs",
+          "label": "Runs",
+          "regions": {
+            "table": { "t": "Runs", "card": true },
+            "view": { "t": "View steps", "grow": 6 }
+          },
+          "say": "{table} Runs lists every customer who went through it. {view click} View steps opens one customer's run."
+        },
+        {
+          "screen": "xr-health",
+          "label": "Health",
+          "regions": {
+            "ok": { "t": "Everything looks healthy", "card": true },
+            "fails": { "t": "Failures in the last 7 days", "card": true },
+            "tpl": { "t": "WhatsApp templates", "card": true },
+            "locs": { "t": "Locations not ready yet", "card": true }
+          },
+          "say": "The Health tab shows anything that needs your attention: {fails} failures in the last seven days, {tpl} the WhatsApp templates it uses, {locs} and locations that aren't ready yet. {ok} Here, everything looks healthy."
+        },
+        {
+          "screen": "location-leaderboard",
+          "label": "Impact → Leaderboard",
+          "say": "The Impact tab adds it all up. {1} On the Growth plan and up, the leaderboard compares your branches, {2} ranked by the measure you choose, {4} and grouped by region."
+        },
+        {
+          "screen": "automations-impact",
+          "label": "Impact",
+          "say": "{1} Impact shows the revenue credited to your automations, {2} and the revenue from customers any automation touched. {4} You can also see it by automation."
+        },
+        {
+          "outro": true,
+          "heading": "That's Results and Impact",
+          "next": "AI Front Desk",
+          "say": "Next, let's meet AI Front Desk."
+        }
+      ]
+    },
+    {
+      "slug": "07-ai-front-desk",
+      "title": "AI Front Desk",
+      "subtitle": "Answers from your own information",
+      "scenes": [
+        { "title": true, "say": "AI Front Desk answers your customers' messages from your own information, and hands everything else to your team." },
+        {
+          "screen": "ai-front-desk",
+          "label": "Automations → AI Front Desk",
+          "say": "You'll find it under Automations, then AI Front Desk. It only replies to customers who message you first. {tabs} These tabs cover its knowledge, skills, guardrails, a test bench and analytics. {2} Here you see the AI conversations used this month, against your plan. {modes} Choose its mode: off; suggest, where your team sees a drafted reply and decides; auto; or after hours only. {langs} It replies in the customer's language, including Hindi, Tamil and more. {3} And if you ever need to, turn it off for all locations, in one click."
+        },
+        {
+          "screen": "ai-front-desk-knowledge",
+          "label": "Knowledge",
+          "regions": {
+            "suggested": { "t": "Suggested from your inbox", "card": true },
+            "faqs": { "t": "Add FAQ", "grow": 6 }
+          },
+          "say": "It answers from your knowledge. {suggested} Suggested from your inbox lists questions customers asked that aren't answered yet, so you can add an answer in one click. {faqs} You can add your own FAQs, and upload documents, like your price list."
+        },
+        {
+          "screen": "ai-front-desk-skills",
+          "label": "Skills",
+          "regions": {
+            "info": { "t": ["INFORMATION", "Lists your services and prices — only the ones you entered."], "x": [36, 1062], "grow": 6 },
+            "booking": { "t": ["BOOKING", "When nothing suits, sends your team a requested time to confirm."], "x": [36, 1062], "grow": 6 }
+          },
+          "say": "Skills decide what it can do. {info} It can share location details, and the services and prices you entered. {booking} It can check free times, and book them. Switch off anything you don't want it to do."
+        },
+        {
+          "screen": "ai-front-desk-guardrails",
+          "label": "Guardrails",
+          "regions": {
+            "hand": { "t": ["HAND OVER TO YOUR TEAM WHEN", "VIPs always get a person."], "grow": 6 },
+            "limits": { "t": ["LIMITS", "It politely declines and offers your team."], "grow": 6 },
+            "ai": { "t": ["TELL CUSTOMERS IT'S AN AI", "Add an “AI assistant” line to the first reply"], "x": [47, 1051], "grow": [6, 6, 6, 22] }
+          },
+          "say": "{hand} Guardrails say when to hand over to your team, for example when a customer is upset, or there's a problem with a booking. {limits} You can set limits, and topics it must not discuss. {ai} And it tells customers it's an AI. That's on by default, and we recommend keeping it on."
+        },
+        {
+          "screen": "ai-front-desk-test-bench",
+          "label": "Test bench",
+          "regions": { "chat": { "t": "Chat as a customer", "card": true } },
+          "say": "{chat} On the test bench, chat as a customer at any branch. {2} Why it answered that shows the knowledge it used. {3} Golden questions are saved with what a correct answer must include, {4 click} and they run again whenever your knowledge changes."
+        },
+        {
+          "screen": "inbox-handoff",
+          "label": "Hand-offs in the Inbox",
+          "say": "When it hands a chat to your team, it shows in the Inbox. {1} Needs a person shows the chats waiting for you. {2} I'll take it pauses the automation for that customer. {3} Let the assistant handle it hands it back. {4} And a suggested reply, with its sources, is ready to edit or send."
+        },
+        {
+          "outro": true,
+          "heading": "That's AI Front Desk",
+          "next": "Forms",
+          "say": "Next, let's look at Forms."
+        }
+      ]
+    },
+    {
+      "slug": "08-forms",
+      "title": "Forms",
+      "subtitle": "Collect details in a few taps",
+      "scenes": [
+        { "title": true, "say": "A Form collects details from a customer in a few taps, and the answers land on their profile." },
+        {
+          "screen": "forms-list",
+          "label": "Automations → Forms",
+          "say": "In India, a Form opens right inside WhatsApp. Every Form also has a web version, for texts, email and QR codes. {3} Each Form shows its status, where it's used, its responses and its completion. {5} WhatsApp Form health lists anything that needs attention. {1 click} To make one, select New Form."
+        },
+        {
+          "screen": "new-form",
+          "label": "New Form",
+          "say": "{1} Describe your form, and AI builds the screens and questions, for you to review. {2} Or start from a template, such as feedback, enquiries or sign-ups. {3} Or start blank."
+        },
+        {
+          "screen": "form-builder",
+          "label": "The Form builder",
+          "regions": { "parts": { "t": ["ADD TO THIS SCREEN", "Link"], "x": [0, 270], "grow": [0, 6, 0, 6] } },
+          "say": "{1} In the Form builder, add screens, {parts} and add parts to each screen, like short answers, choices, dates or a rating. {3} Switch the preview between WhatsApp and the web version. {4} Data mapping sets where each answer is saved on the customer. {5} Meta's checks show whether it's ready. {6} Test on phone sends it to you first. {7 click} Then publish your changes. It usually goes live within seconds."
+        },
+        {
+          "screen": "form-test",
+          "label": "Test on your phone",
+          "say": "{1} To test, enter your phone number with its country code, {2 click} and select Send test. It sends your current draft, and test answers aren't counted."
+        },
+        {
+          "screen": "form-responses",
+          "label": "Responses",
+          "say": "{1} Responses shows each customer's answers. {3} You also see how many were sent and filled in, by channel and by location, {4} and the answers at a glance. {2} You can export them as a CSV file. Answers are stored encrypted, and only Owners and Admins can see them."
+        },
+        {
+          "outro": true,
+          "heading": "That's Forms",
+          "next": "Bookings",
+          "say": "Next, let's set up Bookings."
+        }
+      ]
+    },
+    {
+      "slug": "09-bookings",
+      "title": "Bookings",
+      "subtitle": "A booking page for every branch",
+      "scenes": [
+        { "title": true, "say": "With Bookings, customers book a time with you in a chat, or on your booking page, and no two people get the same slot." },
+        {
+          "screen": "bookings-calendar",
+          "label": "Engagement → Bookings",
+          "say": "You'll find it under Engagement, then Bookings. {1} Switch between day and week. {2} Today, and the arrows, move between days or weeks. {3} The plus adds a booking on that day. {week nobox} Select any booking to confirm, reschedule or cancel it, or mark it completed or a no-show."
+        },
+        {
+          "screen": "new-booking",
+          "label": "New booking",
+          "say": "{1} For a new booking, choose an existing customer, or add a new one. {2} Choose the service and staff, then the date and a free time. {3} Walk-in skips notice and opening hours. {4 click} Then save the booking."
+        },
+        {
+          "screen": "booking-services",
+          "label": "Bookings → Settings",
+          "say": "Owners and Admins set up Bookings under Settings. {1} Start with your services. {2} Add a service, or {3 click} edit one."
+        },
+        {
+          "screen": "booking-service-edit",
+          "label": "Edit a service",
+          "say": "{1} Choose how bookings are confirmed: instantly, or by your team. {2} You can ask for a deposit, paid through your own Razorpay or Stripe account. {3} Choose where the service is offered, {4} and who performs it."
+        },
+        {
+          "screen": "booking-staff",
+          "label": "Staff",
+          "say": "{1} Add staff: the people, rooms or chairs that bookings are made with. They don't need a Reppaxio login. {2} Connect their calendar, so busy times block slots."
+        },
+        {
+          "screen": "booking-rules",
+          "label": "Rules",
+          "regions": { "rules": { "t": "Default for all locations", "card": true } },
+          "say": "{rules} Rules set the minimum notice, how far ahead customers can book, and how often start times appear. {2} A branch can have its own rules, and Use default goes back to the defaults."
+        },
+        {
+          "screen": "booking-holidays",
+          "label": "Holidays",
+          "say": "{1} Add your holidays and closures, {2} and let a location stay open on any holiday."
+        },
+        {
+          "screen": "booking-page-link",
+          "label": "Booking page",
+          "say": "Every location has its own booking page. {1 click} Copy its link, and share it anywhere: your website, your Instagram bio, or your Google profile. {2} Or download its QR code."
+        },
+        {
+          "screen": "booking-payments",
+          "label": "Payments",
+          "regions": { "links": { "t": "Membership renewal", "card": true, "grow": [0, 28, 0, 0] } },
+          "say": "{1} For deposits, connect your own payment account: Razorpay in India, or Stripe in the US. Keys are stored encrypted, and payments go straight to your account. {links} Recent payment links are listed below."
+        },
+        {
+          "outro": true,
+          "heading": "That's Bookings",
+          "next": "Entry points and missed calls",
+          "say": "Confirmations and reminders come from ready-made automations. Next, let's look at entry points."
+        }
+      ]
+    },
+    {
+      "slug": "10-entry-points",
+      "title": "Entry points and missed calls",
+      "subtitle": "Start the right chat, at the right branch",
+      "scenes": [
+        { "title": true, "say": "Entry points start a chat with the right branch, and tell you where each customer came from." },
+        {
+          "screen": "entry-points",
+          "label": "Automations → Entry points",
+          "say": "Find them under Automations, then Entry points. {table} Each one shows its clicks, scans, chats, new customers and revenue. {2} Create location links makes a chat link for every branch. {3 click} Or select New entry point."
+        },
+        {
+          "screen": "new-entry-point",
+          "label": "New entry point",
+          "say": "{1} Choose a QR poster for tables, counters and receipts, or a chat link for Instagram, emails or your website. {2} Choose what it opens: a WhatsApp chat with a ready-to-send hello, or a Form. {3} Pick an automation to start, or leave it empty to use your usual replies. {4 click} Then select Create."
+        },
+        {
+          "screen": "entry-point-links-qr",
+          "label": "Links & QR",
+          "regions": {
+            "links": { "t": ["Short link — share this", "Skips counting — use it only where short links aren't allowed."], "grow": 8 },
+            "poster": { "t": ["Poster", "Print PDF"], "x": [355, 945], "grow": 8 }
+          },
+          "say": "{links} Each entry point has a short link. Every click is counted, and you can change where it leads without reprinting. {poster} You can also download a poster, as an image, or a print-ready PDF."
+        },
+        {
+          "screen": "google-button",
+          "label": "Google button",
+          "regions": { "intro": { "t": "Add a WhatsApp chat button to Google", "card": true } },
+          "say": "{intro} The Google button lets people who find you on Google and Maps start a WhatsApp chat in one tap. In the US, it's a Text us button. {1} Check availability, then {2 click} add it to every location that can show it."
+        },
+        {
+          "screen": "website-widget",
+          "label": "Website widget",
+          "say": "{1} For your website, get your widget code, and paste it in. {2} Visitors see a floating chat button, and pick their nearest branch."
+        },
+        {
+          "screen": "click-to-whatsapp-ads",
+          "label": "Click-to-WhatsApp ads",
+          "say": "{1} In India, your Click-to-WhatsApp ads appear here once someone messages you from one. Tell Reppaxio which branch each ad is for. {2} Ad results show the chats, leads, bookings and revenue from each ad."
+        },
+        {
+          "screen": "missed-calls-india",
+          "label": "Missed calls · India",
+          "say": "When nobody answers a call, the caller gets a friendly message, once a day at most. {1} In India, turn it on for each WhatsApp number. {2} Then set up the reply with the Missed call template."
+        },
+        {
+          "screen": "missed-calls-us",
+          "label": "Missed calls · US",
+          "regions": {
+            "steps": { "t": ["1. Your phone rings first", "3. They get one text"], "card": true },
+            "nums": { "t": "Your numbers", "card": true }
+          },
+          "say": "{steps} In the US, calls ring your branch's phone first. If nobody picks up, the caller gets one friendly text. {nums} Turn it on for each number."
+        },
+        {
+          "outro": true,
+          "heading": "That's the Automations guide",
+          "say": "That's the end of the Automations guide. If you have any questions, your Reppaxio account manager is happy to help."
+        }
+      ]
+    }
+  ]
+}

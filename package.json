@@ -9,6 +9,7 @@
     "@anthropic-ai/sdk": "^0.100.1",
     "@remotion/bundler": "4.0.382",
     "@remotion/cli": "4.0.382",
+    "@remotion/google-fonts": "4.0.382",
     "@remotion/preload": "^4.0.382",
     "@remotion/renderer": "4.0.382",
     "@remotion/studio": "4.0.382",
@@ -40,7 +41,17 @@
     "build": "remotion bundle",
     "upgrade": "remotion upgrade",
     "lint": "eslint src && tsc",
-    "generate": "tsx src/auto/pipeline/generate.ts"
+    "generate": "tsx src/auto/pipeline/generate.ts",
+    "guides:capture": "node tools/guide-capture/capture.mjs",
+    "guides:build": "tsx scripts/guides/build.ts",
+    "guides:render": "tsx scripts/guides/render.ts",
+    "characters:build": "tsx scripts/characters/build.ts",
+    "characters:pose": "tsx scripts/characters/pose.ts",
+    "characters:sfx": "tsx scripts/characters/sfx.ts",
+    "characters:animate": "tsx scripts/characters/animate.ts",
+    "characters:render": "tsx scripts/characters/render.ts",
+    "characters:audition": "tsx scripts/characters/audition.ts",
+    "characters:music": "tsx scripts/characters/music.ts"
   },
   "sideEffects": [
     "*.css"

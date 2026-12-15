@@ -1,0 +1,220 @@
+{
+  "guide": "commerce-connect",
+  "feature": "Commerce Connect",
+  "footnote": "Repaxio's team turns Commerce Connect on for your business. It comes with the Growth, Professional and Enterprise plans. Questions? Your Repaxio account manager can help.",
+  "captionFixups": [["Reppaxio", "Repaxio"]],
+  "phoneScreens": ["tracking-page-phone", "tracking-page-courier-link", "tracking-page-india-post"],
+  "regions": {
+    "integrations-online-store-section": {
+      "couriers": { "t": ["Shiprocket", "Ship24"], "nth": 1, "card": true }
+    },
+    "order-updates-automation": {
+      "stages": { "t": ["Order placed", "Returned to the store"], "card": true }
+    },
+    "inbox-order-card": {
+      "chat": { "t": ["Send me updates for order #1042", "Will it come before 6 pm? I can pay by UPI on delivery too?"], "x": [24, 596], "grow": 10 },
+      "card": { "t": ["ONLINE ORDER", "OTHER ORDERS (1)"], "x": [604, 904], "grow": [6, 8, 6, 70] }
+    }
+  },
+  "videos": [
+    {
+      "slug": "01-overview",
+      "title": "Commerce Connect at a glance",
+      "subtitle": "Order updates, from order placed to delivered",
+      "scenes": [
+        { "title": true, "say": "Here's a quick tour of Commerce Connect." },
+        {
+          "screen": "integrations-online-store-section",
+          "label": "Integrations → Online store and shipping",
+          "say": "Commerce Connect sends buyers who opt in a message at every step of their order, from order placed to delivered. On WhatsApp in India, and by text in the US. {8} It works with Shopify and WooCommerce stores, with Shiprocket for delivery updates, and with Ship24 for other couriers, like India Post."
+        },
+        {
+          "screen": "order-updates-automation",
+          "label": "Order updates",
+          "say": "{stages} Order messages are a ready-made automation called Order updates, with a switch for every stage."
+        },
+        {
+          "screen": "cod-confirmation",
+          "label": "Cash on delivery",
+          "say": "{3+4} Cash-on-delivery buyers are asked to confirm before you ship, so fewer parcels are refused at the door."
+        },
+        {
+          "screen": "tracking-page-phone",
+          "label": "The tracking page",
+          "say": "{1} Buyers get a tracking page in your shop's brand, {2} with every stage of their order."
+        },
+        {
+          "screen": "inbox-order-card",
+          "label": "Inbox",
+          "say": "{card} And when a buyer replies, the chat lands in your Inbox with the order right beside it, so your team can answer without opening the store."
+        },
+        {
+          "outro": true,
+          "heading": "Commerce Connect, at a glance",
+          "next": "Connect your store",
+          "say": "Reppaxio's team turns Commerce Connect on for your business, and it comes with the Growth, Professional and Enterprise plans. Next, let's connect your store."
+        }
+      ]
+    },
+    {
+      "slug": "02-connect-your-store",
+      "title": "Connect your store",
+      "subtitle": "WooCommerce and Shopify",
+      "scenes": [
+        { "title": true, "backdrop": "woocommerce-connect-dialog", "say": "Let's connect your online store. Only Owners and Admins can do this." },
+        {
+          "screen": "integrations-online-store-section",
+          "label": "Integrations → Online store and shipping",
+          "say": "Go to Integrations, then Online store and shipping. {8} Each platform has its own card. You choose the branch a store sells for as you connect it."
+        },
+        {
+          "screen": "woocommerce-connect-dialog",
+          "label": "Connect WooCommerce",
+          "say": "For WooCommerce, select Connect WooCommerce, and get a {1} connect code. Here's your code. {2 click} Copy it. It works once, {3} for thirty minutes. {4} Then follow the three steps in WordPress: install the Reppaxio plugin, which your account manager sends you, open the Reppaxio page under WooCommerce, and paste the code. {5} Keep this window open. It changes to connected by itself."
+        },
+        {
+          "screen": "woocommerce-health-card",
+          "label": "The store's health card",
+          "say": "Once it's connected, the store has its own health card. {1} You see its status, {2} its address, and the branch it sells for. {3} When the last order arrived, {4} and any failed updates in the last seven days. {5} If you ever need to, Reconnect gives you a new code."
+        },
+        {
+          "screen": "shopify-connect-dialog",
+          "label": "Connect Shopify",
+          "say": "Before you connect a Shopify store, check with your Reppaxio account manager. Then select Connect Shopify. {1} Enter your store's myshopify.com address. {2} You'll find it in Shopify, under Settings, then Domains. {3} Choose the branch, and select {5 click} Continue to Shopify. Approve Reppaxio there, and Shopify brings you back, connected."
+        },
+        {
+          "screen": "shopify-health-card",
+          "label": "The Shopify health card",
+          "say": "{1+2} Your Shopify store gets its own health card too, {3} with the last order Reppaxio received."
+        },
+        {
+          "screen": "disconnect-confirm",
+          "label": "Disconnect",
+          "say": "If you ever disconnect a store, Reppaxio asks you first. {1} Buyers stop getting order messages, your order history is kept, and you can connect it again at any time. {2} Keep connected closes this without changing anything."
+        },
+        {
+          "outro": true,
+          "heading": "Your store is connected",
+          "next": "Connect your courier",
+          "say": "Next, let's connect your courier, so buyers hear when a parcel is out for delivery."
+        }
+      ]
+    },
+    {
+      "slug": "03-connect-your-courier",
+      "title": "Connect your courier",
+      "subtitle": "Shiprocket and Ship24",
+      "scenes": [
+        { "title": true, "backdrop": "shiprocket-webhook-details", "say": "A store's own updates usually stop at shipped. A courier connection adds what happens next." },
+        {
+          "screen": "integrations-online-store-section",
+          "label": "Integrations → Online store and shipping",
+          "say": "{couriers} If you ship with Shiprocket, connect it here. For parcels you ship any other way, like India Post, connect Ship24. Connect your store first, so each parcel can be matched to its order."
+        },
+        {
+          "screen": "shiprocket-connect-dialog",
+          "label": "Connect Shiprocket",
+          "say": "In Shiprocket, first create an API user, under Settings, then API. {1+2} Enter its email here. It must be different from your own Shiprocket login. {3} Enter its password. Reppaxio keeps it encrypted. {5 click} Then select Connect."
+        },
+        {
+          "screen": "shiprocket-webhook-details",
+          "label": "Shiprocket webhook",
+          "say": "{1} Shiprocket is connected. There's one more step. {2} In Shiprocket, go to Settings, API, then Webhooks. {3} Paste the webhook URL, {4} then the security token, and save. {5} And turn off Shiprocket's own buyer messages, so buyers don't get two of each update."
+        },
+        {
+          "screen": "ship24-connect-dialog",
+          "label": "Connect Ship24",
+          "say": "Ship24 follows parcels for couriers that don't send updates themselves, on your own Ship24 account. {1} Follow the three steps. {2} Paste this webhook URL in Ship24, {3+4} then copy your API key and webhook secret back here. {5} Ship24 counts each parcel it tracks against your plan, and Reppaxio only tracks parcels of buyers who opted in. {6 click} Then select Connect."
+        },
+        {
+          "screen": "courier-health-cards",
+          "label": "Courier health cards",
+          "say": "Each courier has its own health card. {1} You see its status, {2} and when it last sent an update. {5} Webhook details shows the URL and token again. {6+7} If something needs attention, the reason is right there, {8} with Reconnect to fix it."
+        },
+        {
+          "outro": true,
+          "heading": "Your courier is connected",
+          "next": "Set up Order updates",
+          "say": "Next, let's set up the messages your buyers get."
+        }
+      ]
+    },
+    {
+      "slug": "04-order-updates",
+      "title": "Set up Order updates",
+      "subtitle": "Choose what your buyers hear, and when",
+      "scenes": [
+        { "title": true, "backdrop": "order-updates-automation", "say": "Order messages are a ready-made automation, called Order updates. Here's how to set it up." },
+        {
+          "screen": "order-updates-automation",
+          "label": "Order updates · Step 2 of 7",
+          "say": "Select Order updates in the templates, and follow the setup wizard. Step two is where you choose what it sends. {1} Pick the message language: English or Hindi, in India. {2} Cash-on-delivery confirmation sends Confirm and Cancel buttons. Nothing is cancelled automatically. {3} In transit is off by default. Most buyers don't need it. {4} Out for delivery is sent as soon as the courier reports it, even early in the morning. {5} Delivery attempt failed lets the buyer reply to change the address or time. {7} Then choose how many days after delivery to ask for a review. Every buyer gets the same ask. {8} And choose the loyalty points for each delivered order. They're given to every buyer, so points never depend on a review."
+        },
+        {
+          "screen": "cod-confirmation",
+          "label": "The cash-on-delivery step",
+          "say": "Here's the cash-on-delivery step, in the builder. {3} The buyer sees the order number, your shop, the amount and the items, {4} with Confirm order and Cancel order buttons. {2} With no answer, it reminds them once, after a day. {5} When they confirm, Reppaxio records it and tells your store. {7} And a buyer who types a question instead is flagged for your team."
+        },
+        {
+          "outro": true,
+          "heading": "Order updates is ready",
+          "next": "What your buyers see",
+          "say": "Reppaxio submits the WhatsApp templates for you, and Order updates starts sending once Meta approves them. Next, let's see what your buyers get."
+        }
+      ]
+    },
+    {
+      "slug": "05-what-buyers-see",
+      "title": "What your buyers see",
+      "subtitle": "Opting in, and the tracking page",
+      "scenes": [
+        { "title": true, "backdrop": "tracking-page-phone", "say": "Here's what your buyers see, from opting in, to their tracking page." },
+        {
+          "screen": "opt-in-by-message",
+          "label": "Opting in",
+          "say": "Order messages only go to buyers who agree to hear from your shop. {1} A buyer can opt in by sending a message, like this one. {2} Reppaxio checks it comes from the phone number on the order, and replies straight away."
+        },
+        {
+          "screen": "tracking-page-phone",
+          "label": "The tracking page",
+          "regions": { "live": { "t": ["Delhivery", "Live updates"], "card": true } },
+          "say": "The shipped message links to a tracking page in your shop's brand. {1} It shows your shop, the branch and the order number. {2} Each stage, with its date and time. {3} News from the courier sits under its step. {live} While Shiprocket or Ship24 tracks the parcel, it shows live updates, {5} with a button to the parcel's own tracking page. {6} And in India, Chat with us on WhatsApp opens a chat with your branch."
+        },
+        {
+          "screen": "tracking-page-courier-link",
+          "label": "Without live updates",
+          "say": "{2} When no courier connection tracks the parcel, the page shows the courier and the tracking number, {4} with a button to the courier's own tracking page."
+        },
+        {
+          "screen": "tracking-page-india-post",
+          "label": "India Post",
+          "say": "{2} For India Post, the page explains how to track it, {1} with the number ready to copy, {3} and a button to India Post's website."
+        },
+        {
+          "outro": true,
+          "heading": "That's what buyers see",
+          "next": "Buyer replies in the Inbox",
+          "say": "The page shows nothing personal beyond the buyer's first name. Next, let's look at buyer replies in your Inbox."
+        }
+      ]
+    },
+    {
+      "slug": "06-buyer-replies",
+      "title": "Buyer replies in the Inbox",
+      "subtitle": "The order, right beside the chat",
+      "scenes": [
+        { "title": true, "backdrop": "inbox-order-card", "say": "When a buyer replies to an order message, the chat lands in your Reppaxio Inbox, with the order right beside it." },
+        {
+          "screen": "inbox-order-card",
+          "label": "Inbox",
+          "say": "{chat nobox} Here's a buyer's chat, with each order update she received. {1} The order card shows the order number, the shop, the branch and the status. {2} The items and the total. {3} The payment method, and the cash-on-delivery answer. Here, it's confirmed by the buyer. If a buyer asks to cancel, or doesn't reply, it says Needs you, so you can decide. {4} Then the courier and tracking number, with links to both tracking pages. {5} Every update, and where it came from, and whether this buyer opted in. {6} And the buyer's other orders. Your team can answer where's my order, without opening the store or the courier's panel."
+        },
+        {
+          "outro": true,
+          "heading": "That's Commerce Connect",
+          "say": "That's the end of the Commerce Connect guide. If you have any questions, your Reppaxio account manager is happy to help."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,350 @@
+{
+  "slug": "rescue-week-us",
+  "title": "Rescue Week reel (US)",
+  "formats": [
+    "portrait"
+  ],
+  "stage": {
+    "phoneH": 0.56,
+    "phoneTop": 0.19,
+    "punchTop": 0.06,
+    "chipTop": 0.014,
+    "brand": false
+  },
+  "captions": false,
+  "tail": 1.4,
+  "story": {
+    "channel": "sms",
+    "business": "Corner Cup Café",
+    "businessInitials": "CC",
+    "category": "Café",
+    "rating": "4.8",
+    "reviewCount": "126",
+    "customer": "Maya T.",
+    "customerShort": "Maya",
+    "threadName": "Corner Cup Café",
+    "visits": [],
+    "request": "",
+    "reviewLink": "",
+    "review": "Best flat white in the neighborhood. Friendly staff, and they remembered my name!",
+    "draftReply": "Thank you, Maya! We're so glad you loved the flat white. See you next time.",
+    "lowStar": {
+      "customer": "",
+      "review": "",
+      "note": ""
+    },
+    "lockTime": "9:14",
+    "lockDate": "Monday, December 7"
+  },
+  "lines": [
+    {
+      "wait": 1.4,
+      "gap": 0,
+      "do": {
+        "start": [
+          {
+            "phone": "thread"
+          },
+          {
+            "punch": "She left you *5 stars.*",
+            "delay": 0.05
+          },
+          {
+            "bubble": {
+              "from": "us",
+              "text": "Left you a 5★ review! Best flat white in town"
+            },
+            "delay": 0.3
+          },
+          {
+            "sfx": "swish",
+            "delay": 0.3
+          }
+        ]
+      }
+    },
+    {
+      "voice": "ghosted",
+      "gap": 0.05,
+      "say": "[smug] Seen. Ignored. {mine}Mine.",
+      "do": {
+        "start": [
+          {
+            "actor": "ghosted",
+            "pose": "sign",
+            "enter": "pop",
+            "x": 0.22,
+            "y": 0.975,
+            "h": 0.36,
+            "sfx": "wobble"
+          },
+          {
+            "punch": "Seen. Ignored. *Mine.*"
+          }
+        ],
+        "mine": [
+          {
+            "ghosts": 3,
+            "sfx": "pop"
+          },
+          {
+            "actor": "ghosted",
+            "emote": "wiggle"
+          }
+        ]
+      }
+    },
+    {
+      "wait": 2.0,
+      "gap": 0.1,
+      "do": {
+        "start": [
+          {
+            "punch": "Day 4. *No reply.*"
+          },
+          {
+            "typing": true,
+            "delay": 0.1
+          },
+          {
+            "bubble": {
+              "from": "us",
+              "text": "Hello? Anyone there?"
+            },
+            "delay": 0.7
+          },
+          {
+            "sfx": "pop",
+            "delay": 0.7
+          },
+          {
+            "ghosts": 6,
+            "delay": 0.9
+          }
+        ]
+      }
+    },
+    {
+      "wait": 1.9,
+      "gap": 0,
+      "do": {
+        "start": [
+          {
+            "punch": "Day 9."
+          },
+          {
+            "typing": true
+          },
+          {
+            "bubble": {
+              "from": "us",
+              "text": "Fine. Next time, somewhere else."
+            },
+            "delay": 0.6
+          },
+          {
+            "sfx": "pop",
+            "delay": 0.6
+          },
+          {
+            "ghosts": 8,
+            "delay": 0.8
+          },
+          {
+            "actor": "ghosted",
+            "emote": "bounce",
+            "delay": 0.8
+          },
+          {
+            "punch": "Don't ghost your *customers.*",
+            "delay": 1.2
+          }
+        ]
+      }
+    },
+    {
+      "wait": 1.1,
+      "gap": 0,
+      "do": {
+        "start": [
+          {
+            "actor": "r",
+            "pose": "stride",
+            "enter": "slide-right",
+            "x": 0.78,
+            "y": 0.975,
+            "h": 0.38,
+            "sfx": "pop"
+          },
+          {
+            "punch": "*Rescue Week.*",
+            "delay": 0.1
+          },
+          {
+            "actor": "ghosted",
+            "emote": "flinch",
+            "delay": 0.35
+          }
+        ]
+      }
+    },
+    {
+      "wait": 2.0,
+      "gap": 0,
+      "do": {
+        "start": [
+          {
+            "phone": "drafted"
+          },
+          {
+            "actor": "r",
+            "pose": "point",
+            "emote": "bounce"
+          },
+          {
+            "punch": "Reply drafted. *You* tap.",
+            "delay": 0.2
+          },
+          {
+            "tap": true,
+            "delay": 1.6
+          },
+          {
+            "sfx": "tap",
+            "delay": 1.6
+          }
+        ]
+      }
+    },
+    {
+      "voice": "r",
+      "gap": 0.05,
+      "say": "[excited] Replied!",
+      "do": {
+        "start": [
+          {
+            "phone": "replied"
+          },
+          {
+            "sfx": "chime"
+          },
+          {
+            "punch": "*Replied!*"
+          },
+          {
+            "actor": "r",
+            "pose": "thumbs-up",
+            "emote": "bounce"
+          },
+          {
+            "actor": "ghosted",
+            "pose": "shock",
+            "emote": "flinch",
+            "delay": 0.15
+          }
+        ]
+      }
+    },
+    {
+      "voice": "ghosted",
+      "gap": 0.05,
+      "say": "[wailing dramatically] Nooooo...",
+      "do": {
+        "start": [
+          {
+            "actor": "ghosted",
+            "exit": "deflate",
+            "delay": 0.05
+          },
+          {
+            "sfx": "deflate",
+            "delay": 0.05
+          },
+          {
+            "ghosts": 0,
+            "delay": 0.15
+          }
+        ]
+      }
+    },
+    {
+      "wait": 2.0,
+      "gap": 0.1,
+      "do": {
+        "start": [
+          {
+            "phone": "thread"
+          },
+          {
+            "bubble": {
+              "from": "us",
+              "text": "You replied!! Bringing my sister Saturday"
+            },
+            "delay": 0.25
+          },
+          {
+            "sfx": "swish",
+            "delay": 0.25
+          },
+          {
+            "punch": "She's *back.* With a friend.",
+            "delay": 0.4
+          },
+          {
+            "actor": "r",
+            "emote": "spin",
+            "delay": 0.5
+          }
+        ]
+      }
+    },
+    {
+      "wait": 1.0,
+      "gap": 0,
+      "do": {
+        "start": [
+          {
+            "phone": "off"
+          },
+          {
+            "punch": null
+          },
+          {
+            "end": {
+              "headline": "Nobody gets ghosted.",
+              "sub": "Rescue Week: 30 days free, then from $79 a month.",
+              "cta": "Start your free trial",
+              "url": "repaxio.com/us"
+            }
+          },
+          {
+            "actor": "r",
+            "pose": "point",
+            "x": 0.5,
+            "h": 0.5,
+            "emote": "bounce",
+            "delay": 0.15
+          }
+        ]
+      }
+    },
+    {
+      "wait": 0.4,
+      "gap": 0.2,
+      "do": {
+        "start": [
+          {
+            "actor": "r",
+            "pose": "thumbs-up",
+            "emote": "bounce"
+          },
+          {
+            "sfx": "chime"
+          }
+        ]
+      }
+    }
+  ],
+  "musicPrompt": "Punchy, playful, high-energy comedic pop instrumental for a 18-second social reel, 126 BPM: bouncy bass, snappy snare, pizzicato strings, glockenspiel stabs, a sneaky spooky-comic theremin hint in the first seconds that flips into a triumphant upbeat drop at the rescue, ending on a big button hit.",
+  "musicVolume": 0.28
+}
